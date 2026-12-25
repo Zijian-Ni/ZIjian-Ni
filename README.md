@@ -21,6 +21,12 @@
   <img src="https://img.shields.io/github/followers/Zijian-Ni?style=flat-square&label=followers&color=6D28D9&logo=github&logoColor=white" alt="GitHub followers" />
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
+  <img src="./assets/metrics-dark.svg" width="100%" alt="Impact metrics: 30 public repos · 307+ total stars · 146 forks · 9 live demos · 1,850+ curated resources · 40% average eval compute saved" />
+</picture>
+
 </div>
 
 <br/>
@@ -43,11 +49,26 @@
 
 <br/>
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/shiplog-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/shiplog-light.svg" />
+  <img src="./assets/shiplog-dark.svg" width="100%" alt="Ship log 2026.08 → 2026.12: earlycall, Staye Production v2, Awesome AI Agents 2026, Aurora Cloud Ops &amp; Spatial R&amp;D, Aurora Evidence Suite &amp; Tianji 天机" />
+</picture>
+</div>
+
+<details>
+<summary><b>🧾 Full ship-log notes & links | 完整动态与链接</b></summary>
+
+<br/>
+
 - **2026.12 · Shipped [`earlycall`](https://github.com/Zijian-Ni/earlycall)** ([Live Demo](https://zijian-ni.github.io/earlycall/)) — Zero-dependency Python library & CLI for sequential LLM/agent A/B evals with a guaranteed error rate; replayed 4,816 SWE-bench Verified races with **40% average compute savings** (up to 73% on large gaps).
 - **2026.12 · [`Staye`](https://stayewith.com) Production v2** — Three-rail live payments (**Stripe LIVE + PayPal LIVE + WeChat Global Pay v3**), **Singapore + London Neon PostgreSQL 18 real-time WAL logical replication** with RTT-aware read routing, 7-dimension ID forensics with cryptographic destruction receipts, trilingual **EN / 中文 / 한국어** SSR, and **236 test files (1,882 unit + 308 real-PG + 24 Playwright E2E)** green in CI.
 - **2026.12 · [`Awesome AI Agents 2026`](https://github.com/Zijian-Ni/awesome-ai-agents-2026)** ([Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents-2026/en/)) — Scaled to **1,850+ curated resources across 38 categories** in trilingual lockstep (`en / zh / ja`, **262★ · 143⑂**) with CI structure, freshness, and spam-audit gates.
 - **2026.12 · Aurora Cloud Ops & Spatial R&D** — Built `aurora-paas` (`systemd`-isolated lightweight SaaS deploy CLI), `aurora-sentinel` (24/7 cross-region health, payment-probe & host-integrity monitor), and **Apple Vision Pro WebXR** hand-tracking & multimodal spatial HUD prototypes.
 - **2026.08–11 · [`Aurora Evidence Suite`](https://github.com/Zijian-Ni/aurora-evidence-suite)** ([Portal](https://zijian-ni.github.io/aurora-evidence-suite/)) & **[`Tianji 天机`](https://github.com/Zijian-Ni/tianji)** (`19★`) — Expanded local-first agent trust tooling (`Agent Inbox`, `Memory Lens`, `Skillporter`, `ClaimTape`, `Traceboard`, `Evolution Ledger`, `trace-kit`) and hardened multi-server production security across live sites.
+
+</details>
 
 <br/>
 
@@ -196,6 +217,16 @@
 
 <details>
 <summary><b>📂 More projects & full write-ups | 更多项目与完整介绍</b></summary>
+
+<br/>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.svg" />
+  <img src="./assets/ecosystem-dark.svg" width="100%" alt="Ecosystem map: live products, evals &amp; agent trust, open source &amp; catalog, Aurora Universe &amp; ops" />
+</picture>
+</div>
 
 <br/>
 
@@ -785,6 +816,19 @@ A student checking homework, a parent checking an AI answer, a PM checking an ev
 
 ### 📅 Recent Experience & Milestones (Jul – Dec 2026) | 近期经历与里程碑
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg" />
+  <img src="./assets/timeline-dark.svg" width="100%" alt="Journey timeline Jul – Dec 2026: earlycall, Staye Production v2, multi-server security hardening, Vision Pro WebXR R&amp;D, OpenClaw 2026.11 &amp; Tianji, Aurora fleet federation, Aurora Evidence Suite launch, graduation from the University of Leeds" />
+</picture>
+</div>
+
+<details>
+<summary><b>📋 Full milestone table with verified outcomes | 完整里程碑与成果明细</b></summary>
+
+<br/>
+
 | Period | Milestone | Verified Outcome |
 |:------:|:----------|:-----------------|
 | **2026.12** | **Shipped [`earlycall`](https://github.com/Zijian-Ni/earlycall) & Interactive Explorer** | Sequential A/B eval library (Python stdlib, CI `--gate`) — **40% avg savings** across 4,816 SWE-bench Verified races; [live demo](https://zijian-ni.github.io/earlycall/) |
@@ -795,6 +839,8 @@ A student checking homework, a parent checking an AI answer, a PM checking an ev
 | **2026.09** | **Multi-Node Aurora Fleet Federation** | Connected macOS (`小雨`) and Tokyo cloud (`小恋`) as independent OpenClaw Gateways over Tailscale mesh; unified ACP delegation across Hermes & DeepSeek Harness |
 | **2026.08** | **[`Aurora Evidence Suite`](https://github.com/Zijian-Ni/aurora-evidence-suite) Launch** | Shipped 9 local-first agent trust repos (`Agent Inbox`, `Memory Lens`, `Skillporter`, `ClaimTape`, `Traceboard`, `Evolution Ledger`, `Skill Distillery`, `Aurora Orchestra`, `trace-kit`) + 3-layer memory separation (102K+ KB / 241K+ vectors) |
 | **2026.07** | **Graduated — University of Leeds 🎓** | Awarded **BSc (Hons) Computer Science with Artificial Intelligence (Class II Division i / 2:1)** — 3rd-year weighted average 68/100; Intelligent Systems & Robotics 79, Web Services 74, Secure Computing 74 |
+
+</details>
 
 <br/>
 
@@ -1016,6 +1062,19 @@ engineering_roadmap = {
 </div>
 
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cta-light.svg" />
+  <img src="./assets/cta-dark.svg" width="100%" alt="Open to Collaboration · 欢迎合作 — Let's Build the Future Together | 让我们一起构建未来. Hiring? I'm available — AI / Agent Engineering · Full-Stack (TypeScript + Python) · flexible start, remote or on-site. AI Evaluation, Reliability &amp; Agent Infrastructure R&amp;D · Open Source Contributions · Innovative Project Ideas · Aurora Universe Expansion · Startup &amp; Product Opportunities — Philiapedia · Staye" />
+</picture>
+</div>
+
+<details>
+<summary><b>💬 Open to Collaboration — full list | 欢迎合作 · 完整列表</b></summary>
+
+<br/>
+
+<div align="center">
 
 ### Let's Build the Future Together | 让我们一起构建未来
 
@@ -1049,6 +1108,8 @@ engineering_roadmap = {
 🏢 Startup & Product Opportunities — Philiapedia · Staye
 
 </div>
+
+</details>
 
 <br/>
 
