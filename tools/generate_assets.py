@@ -195,7 +195,7 @@ def hero(t):
 
       <text x="72" y="250" font-size="24" font-weight="500" fill="{sub}">CS with AI @ University of Leeds</text>
       <text x="72" y="287" font-size="19" fill="{meta}"><tspan fill="{a[1] if d else '#6D28D9'}" font-weight="600">AI Agent Architect</tspan><tspan dx="12" fill="{faint}">·</tspan><tspan dx="12">Building Aurora Universe 🌌</tspan></text>
-      <text x="72" y="326" font-size="15" fill="{meta}" font-family="{MONO}" letter-spacing="0.5">philiapedia.com</text>
+      <text x="72" y="326" font-size="14.5" fill="{meta}" font-family="{MONO}" letter-spacing="0.4">stayewith.com  ·  philiapedia.com  ·  zijian-ni.github.io/portfolio</text>
     </g>
 
     <g>
@@ -284,12 +284,30 @@ def header(t, num, en, zh):
 '''
 
 
-# ---------------------------------------------------------------- STATUS CARD (latest updates placeholder)
+# ---------------------------------------------------------------- STATUS CARD (latest updates)
 def status(t):
     d = t["name"] == "dark"
     a = t["accent"]
-    W, H = 1200, 236
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Latest updates — reserved slot. 最新动态：预留位置，待本人填写。">
+    at = t["accentText"]
+    W, H = 1200, 326
+    rows = [
+        ("01", at[0], "earlycall", "Sequential A/B eval library &amp; live demo · ~40% compute savings across 4,816 SWE-bench Verified races"),
+        ("02", at[1], "Staye", "3-rail live payments (Stripe / PayPal / WeChat v3) · SG+UK Neon PG18 WAL sync · 2,200+ tests green"),
+        ("03", at[2], "Awesome AI", "1,850+ resources · 38 categories (en/zh/ja) · Agent Almanac live · 262★ / 143⑂ · CI audited"),
+        ("04", at[0], "Aurora Ops", "OpenClaw 2026.11 · 102K+ KB (241K vec) · aurora-paas + 24/7 sentinel · Vision Pro WebXR R&amp;D"),
+        ("05", at[1], "Open Roles", "BSc (Hons) CS with AI (Leeds, 2:1) · Open to AI / Agent / Full-Stack engineering roles · Flexible start"),
+    ]
+    lines_svg = []
+    for idx, (num, col, tag, desc) in enumerate(rows):
+        y = 126 + idx * 34
+        lines_svg.append(
+            f'      <text x="36" y="{y}" font-family="{MONO}" font-size="14" fill="{col}">{num}</text>\n'
+            f'      <text x="68" y="{y}" font-family="{MONO}" font-size="14.5" font-weight="600" fill="{t["text"]}">{tag}</text>\n'
+            f'      <text x="184" y="{y}" font-family="{MONO}" font-size="14" fill="{t["faint"]}">│</text>\n'
+            f'      <text x="204" y="{y}" font-family="{SANS}" font-size="16" fill="{t["sub"]}">{desc}</text>'
+        )
+    body = "\n".join(lines_svg)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Latest signals (Dec 2026): earlycall sequential evals, Staye 3-rail live payments and dual-region Neon WAL sync, Awesome AI Agents 2026 at 1850+ resources, Aurora Ops and Vision Pro WebXR R&amp;D, open to AI / Agent / Full-Stack roles.">
   <defs>
     {accent_gradient(t)}
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
@@ -326,18 +344,17 @@ def status(t):
     <circle cx="28" cy="24" r="5.5" fill="#FF5F57" opacity="0.9"/>
     <circle cx="48" cy="24" r="5.5" fill="#FEBC2E" opacity="0.9"/>
     <circle cx="68" cy="24" r="5.5" fill="#28C840" opacity="0.9"/>
-    <text x="96" y="29" font-family="{MONO}" font-size="14" fill="{t["meta"]}" letter-spacing="1.2">aurora@universe: ~/latest-updates</text>
+    <text x="96" y="29" font-family="{MONO}" font-size="14" fill="{t["meta"]}" letter-spacing="1.2">aurora@universe: ~/latest-signals</text>
     <g class="live">
-      <circle cx="{W-176}" cy="24" r="4.5" fill="{a[0]}"/>
+      <circle cx="{W-166}" cy="24" r="4.5" fill="{a[0]}"/>
     </g>
-    <text x="{W-164}" y="29" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{t["meta"]}">RESERVED SLOT</text>
+    <text x="{W-154}" y="29" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{t["meta"]}">LIVE · 2026.12</text>
 
-    <g font-family="{MONO}" font-size="18">
-      <text x="36" y="92" fill="{a[1] if d else '#6D28D9'}">❯<tspan dx="14" fill="{t["sub"]}">status --now</tspan></text>
-      <text x="36" y="132" fill="{t["faint"]}">·<tspan dx="14" fill="{t["text"]}" font-family="{SANS}" font-size="20">最新动态与近况 · 预留位置，待本人填写</tspan></text>
-      <text x="36" y="168" fill="{t["faint"]}">·<tspan dx="14" fill="{t["meta"]}" font-family="{SANS}" font-size="18">Latest updates &amp; recent activity — reserved for the owner to fill in</tspan></text>
-      <text x="36" y="206" fill="{a[0] if d else '#0F766E'}">❯</text>
-      <rect class="cursor" x="62" y="191" width="11" height="20" rx="1.5" fill="{a[0] if d else '#0F766E'}" opacity="0.9"/>
+    <g>
+      <text x="36" y="88" font-family="{MONO}" font-size="17" fill="{a[1] if d else '#6D28D9'}">❯<tspan dx="12" fill="{t["sub"]}">status --now --verified</tspan><tspan dx="16" font-size="13.5" fill="{t["faint"]}"># 30 public repos · 307+ stars · 9 live demos</tspan></text>
+{body}
+      <text x="36" y="298" font-family="{MONO}" font-size="17" fill="{a[0] if d else '#0F766E'}">❯</text>
+      <rect class="cursor" x="60" y="283" width="10" height="19" rx="1.5" fill="{a[0] if d else '#0F766E'}" opacity="0.9"/>
     </g>
     <rect x="1" y="{H-4}" width="{W-2}" height="3" fill="url(#accent)" opacity="0.85"/>
   </g>
@@ -395,8 +412,8 @@ def bento(t):
     <text x="32" y="154" font-family="{SANS}" font-size="22" fill="{t["meta"]}">倪子健</text>
     <rect x="32" y="176" width="64" height="3" rx="1.5" fill="url(#accent)"/>
     <text x="32" y="218" font-family="{SANS}" font-size="22" font-weight="500" fill="{t["sub"]}">CS with AI @ University of Leeds</text>
-    <text x="32" y="250" font-family="{SANS}" font-size="17" fill="{t["meta"]}">BSc Computer Science with Artificial Intelligence</text>
-    <text x="32" y="276" font-family="{SANS}" font-size="17" fill="{t["meta"]}">Graduated Summer 2026 · 2026 年夏季毕业</text>
+    <text x="32" y="250" font-family="{SANS}" font-size="17" fill="{t["meta"]}">BSc (Hons) · Class II Div i (2:1) · Graduated Jul 2026</text>
+    <text x="32" y="276" font-family="{SANS}" font-size="16.5" fill="{t["meta"]}">30 Public Repos · 307+ Stars · 9 Live Demos</text>
     ''')
     p, _ = pill(t, 32, 292, "AI AGENT ARCHITECT", at[1])
     parts.append(p)
@@ -406,8 +423,8 @@ def bento(t):
     parts.append(f'''
     <text x="{rx0+30}" y="46" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{at[0]}">CURRENT FOCUS · 当前重点</text>
     <text x="{rx0+28}" y="92" font-family="{SANS}" font-size="30" font-weight="700" fill="{t["text"]}">Aurora Universe <tspan fill="{t["meta"]}" font-weight="500" font-size="24">极光宇宙</tspan></text>
-    <text x="{rx0+30}" y="126" font-family="{SANS}" font-size="17" fill="{t["sub"]}">Multi-device, multi-persona AI mesh · personal Agent OS 24/7</text>
-    <text x="{rx0+30}" y="156" font-family="{SANS}" font-size="17" fill="{t["meta"]}">Embodied: screen vision + RPA hands + input telemetry</text>
+    <text x="{rx0+30}" y="126" font-family="{SANS}" font-size="17" fill="{t["sub"]}">Multi-node AI mesh · OpenClaw Agent OS 24/7 · ACP</text>
+    <text x="{rx0+30}" y="156" font-family="{SANS}" font-size="16.5" fill="{t["meta"]}">102K+ KB · aurora-paas &amp; sentinel · RPA &amp; Vision Pro WebXR</text>
     ''')
 
     # ---- Card C: vision (right bottom of top area)
@@ -417,15 +434,15 @@ def bento(t):
     parts.append(f'''
     <text x="{rx0+30}" y="{cy+42}" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{at[2]}">VISION · 职业愿景</text>
     <text x="{rx0+28}" y="{cy+84}" font-family="{SANS}" font-size="28" font-weight="700" fill="{t["text"]}">AI World Architect</text>
-    <text x="{rx0+30}" y="{cy+114}" font-family="{SANS}" font-size="16.5" fill="{t["meta"]}">Humans and AI agents truly co-create · 人类与 AI Agent 协同共创</text>
+    <text x="{rx0+30}" y="{cy+114}" font-family="{SANS}" font-size="16.5" fill="{t["meta"]}">Humans &amp; AI agents co-create · Evidence over eloquence</text>
     ''')
 
     # ---- Bottom row: 3 highlight cards
     bw = (W - 2 * g) / 3
     highlights = [
-        ("SHIPPED &amp; LIVE", "Staye", "Short-stay rental platform · 短租平台", "Next.js 16 · Prisma · Neon Postgres", at[0], "stayewith.com"),
-        ("SOLO FULL-STACK", "Philiapedia 云庠教育", "AI-driven EdTech platform · AI 教育平台", "Front-end + back-end + AI + deployment", at[1], "philiapedia.com"),
-        ("DISSERTATION", "BattleSheep AI", "MCTS/UCT agent · hexagonal strategy", "87.5% win-rate vs greedy opponents", at[2], "COMP3931"),
+        ("SHIPPED &amp; LIVE", "Staye", "Cross-border short-stay · 跨境短租", "3-rail live pay · SG+UK WAL · 2.2K+ tests", at[0], "stayewith.com"),
+        ("SOLO FULL-STACK", "Philiapedia 云庠教育", "AI-driven EdTech platform · AI 留学备考", "Doubao / OpenAI + RAG · 2023–present", at[1], "philiapedia.com"),
+        ("DISSERTATION", "BattleSheep AI", "MCTS/UCT agent · hexagonal strategy", "87.5% win-rate vs greedy · Leeds BSc", at[2], "COMP3931"),
     ]
     for i, (k, title, l1, l2, col, foot) in enumerate(highlights):
         x = i * (bw + g)
@@ -469,11 +486,11 @@ TECH = [
     ]),
     ("CORE LANGUAGES &amp; WEB", "核心语言与 Web", 0, [
         ("Python", True), ("TypeScript", True), ("JavaScript", True), ("React", True),
-        ("Next.js", True), ("Node.js", True), ("Vite", True), ("Tailwind CSS", True),
+        ("Next.js", True), ("Node.js", True), ("Java", True), ("Tailwind CSS", True),
     ]),
     ("INFRA, DATA &amp; TOOLING", "基础设施、数据与工具", 2, [
         ("PostgreSQL", True), ("Prisma", True), ("Redis", True), ("FastAPI", True),
-        ("Django", True), ("Docker", True), ("Linux", True), ("Git · GitHub", True),
+        ("Django", True), ("Docker", True), ("Linux · systemd", True), ("GitHub Actions", True),
     ]),
 ]
 

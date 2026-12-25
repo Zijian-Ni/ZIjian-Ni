@@ -67,7 +67,7 @@
     <text x="638.0" y="239.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">Node.js</text>
     <rect x="431.3" y="268" width="162.7" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
     <circle cx="449.3" cy="290.0" r="3.5" fill="#5EEAD4" opacity="0.9"/>
-    <text x="463.3" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">Vite</text>
+    <text x="463.3" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">Java</text>
     <rect x="606.0" y="268" width="162.7" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
     <circle cx="624.0" cy="290.0" r="3.5" fill="#5EEAD4" opacity="0.9"/>
     <text x="638.0" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">Tailwind CSS</text><rect x="811.2666666666667" y="0.6" width="388.1333333333333" height="390.8" rx="18" fill="url(#surf2)"/>
@@ -96,8 +96,8 @@
     <text x="1043.3" y="239.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">Docker</text>
     <rect x="836.7" y="268" width="162.7" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
     <circle cx="854.7" cy="290.0" r="3.5" fill="#F0ABFC" opacity="0.9"/>
-    <text x="868.7" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">Linux</text>
+    <text x="868.7" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">Linux · systemd</text>
     <rect x="1011.3" y="268" width="162.7" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
     <circle cx="1029.3" cy="290.0" r="3.5" fill="#F0ABFC" opacity="0.9"/>
-    <text x="1043.3" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">Git · GitHub</text>
+    <text x="1043.3" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#D6DCF7">GitHub Actions</text>
 </svg>
