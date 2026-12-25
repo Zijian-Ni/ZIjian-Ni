@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="372" viewBox="0 0 1200 372" role="img" aria-label="Ecosystem map: live products (Staye, Philiapedia); evals and agent trust (earlycall, Aurora QA, Agent Replay Debugger, Aurora Evidence Suite); open source and catalog (Awesome AI Agents 2026, Tianji, SemantiCache, MCP Gateway, Bilibili MCP); Aurora Universe and ops (OpenClaw 2026.11 fleet, aurora-paas, aurora-sentinel, Vision Pro WebXR, Lord of Mysteries mod)">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4"/><stop offset="0.5" stop-color="#A277FF"/><stop offset="1" stop-color="#F0ABFC"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.6 0; 0.6 0; -0.6 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="numg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#A277FF"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C1124"/><stop offset="1" stop-color="#111833"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#A277FF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.08" cy="0" r="0.8">
+      <stop offset="0" stop-color="#A277FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#A277FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.95" cy="1" r="0.8">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8EA2FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="370" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="1" y="1" width="1198" height="370" rx="18" fill="url(#surface)"/>
+    <rect x="1" y="1" width="1198" height="370" fill="url(#grid)"/>
+    <rect x="1" y="1" width="1198" height="370" fill="url(#glowL)"/>
+    <rect x="1" y="1" width="1198" height="370" fill="url(#glowR)"/>
+    <text x="36" y="42" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" letter-spacing="2.4" fill="#98A3CC">ECOSYSTEM MAP · 生态全景</text>
+    <text x="1164" y="42" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="13" letter-spacing="1.6" fill="#6F7BA6">30 PUBLIC REPOS · 9 LIVE DEMOS</text>
+    <line x1="36" y1="54" x2="1164" y2="54" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="22.0" y="66" width="277.0" height="284" rx="14" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect x="22.0" y="66" width="277.0" height="3" rx="1.5" fill="#5EEAD4" opacity="0.9"/>
+    <text x="40.0" y="98" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#5EEAD4">LIVE PRODUCTS</text>
+    <text x="40.0" y="120" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#6F7BA6" letter-spacing="1">已上线产品</text>
+    <circle cx="45.0" cy="147" r="3.5" fill="#5EEAD4"/>
+    <text x="58.0" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Staye</text>
+    <text x="58.0" y="172" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">stayewith.com · 3-rail live pay</text>
+    <circle cx="45.0" cy="199" r="3.5" fill="#5EEAD4"/>
+    <text x="58.0" y="204" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Philiapedia 云庠教育</text>
+    <text x="58.0" y="224" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">philiapedia.com · since 2023</text>
+    <rect x="315.0" y="66" width="277.0" height="284" rx="14" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect x="315.0" y="66" width="277.0" height="3" rx="1.5" fill="#A277FF" opacity="0.9"/>
+    <text x="333.0" y="98" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#B9A3FF">EVALS &amp; AGENT TRUST</text>
+    <text x="333.0" y="120" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#6F7BA6" letter-spacing="1">评测与可信</text>
+    <circle cx="338.0" cy="147" r="3.5" fill="#B9A3FF"/>
+    <text x="351.0" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">earlycall</text>
+    <text x="351.0" y="172" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">sequential A/B evals</text>
+    <circle cx="338.0" cy="199" r="3.5" fill="#B9A3FF"/>
+    <text x="351.0" y="204" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Aurora QA</text>
+    <text x="351.0" y="224" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">evidence-graded QA</text>
+    <circle cx="338.0" cy="251" r="3.5" fill="#B9A3FF"/>
+    <text x="351.0" y="256" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Agent Replay Debugger</text>
+    <text x="351.0" y="276" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">record · replay · debug</text>
+    <circle cx="338.0" cy="303" r="3.5" fill="#B9A3FF"/>
+    <text x="351.0" y="308" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Aurora Evidence Suite</text>
+    <text x="351.0" y="328" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">9 local-first repos</text>
+    <rect x="608.0" y="66" width="277.0" height="284" rx="14" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect x="608.0" y="66" width="277.0" height="3" rx="1.5" fill="#F0ABFC" opacity="0.9"/>
+    <text x="626.0" y="98" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#F0ABFC">OPEN SOURCE &amp; CATALOG</text>
+    <text x="626.0" y="120" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#6F7BA6" letter-spacing="1">开源与目录</text>
+    <circle cx="631.0" cy="147" r="3.5" fill="#F0ABFC"/>
+    <text x="644.0" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Awesome AI Agents 2026</text>
+    <text x="644.0" y="172" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">1,850+ · 262★ · 143⑂</text>
+    <circle cx="631.0" cy="199" r="3.5" fill="#F0ABFC"/>
+    <text x="644.0" y="204" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Tianji 天机</text>
+    <text x="644.0" y="224" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">offline web app · 19★</text>
+    <circle cx="631.0" cy="251" r="3.5" fill="#F0ABFC"/>
+    <text x="644.0" y="256" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">SemantiCache</text>
+    <text x="644.0" y="276" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">semantic LLM cache</text>
+    <circle cx="631.0" cy="303" r="3.5" fill="#F0ABFC"/>
+    <text x="644.0" y="308" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">MCP Gateway · Bilibili MCP</text>
+    <text x="644.0" y="328" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">MCP infrastructure</text>
+    <rect x="901.0" y="66" width="277.0" height="284" rx="14" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect x="901.0" y="66" width="277.0" height="3" rx="1.5" fill="#5EEAD4" opacity="0.9"/>
+    <text x="919.0" y="98" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#5EEAD4">AURORA UNIVERSE &amp; OPS</text>
+    <text x="919.0" y="120" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#6F7BA6" letter-spacing="1">极光宇宙与运维</text>
+    <circle cx="924.0" cy="147" r="3.5" fill="#5EEAD4"/>
+    <text x="937.0" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">OpenClaw 2026.11 Fleet</text>
+    <text x="937.0" y="172" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">24/7 · 102K+ KB files</text>
+    <circle cx="924.0" cy="199" r="3.5" fill="#5EEAD4"/>
+    <text x="937.0" y="204" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">aurora-paas · sentinel</text>
+    <text x="937.0" y="224" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">deploy CLI · 24/7 monitor</text>
+    <circle cx="924.0" cy="251" r="3.5" fill="#5EEAD4"/>
+    <text x="937.0" y="256" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Vision Pro WebXR</text>
+    <text x="937.0" y="276" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">spatial R&amp;D · Dec 2026</text>
+    <circle cx="924.0" cy="303" r="3.5" fill="#5EEAD4"/>
+    <text x="937.0" y="308" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600" fill="#F4F6FF">Lord of Mysteries Mod</text>
+    <text x="937.0" y="328" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#98A3CC">Forge 1.20.1 · w/ Herdeny</text>
+    <rect x="1" y="368" width="1198" height="3" fill="url(#accent)" opacity="0.85"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="370" rx="18" fill="none" stroke="url(#border)" stroke-width="1.4"/>
+</svg>

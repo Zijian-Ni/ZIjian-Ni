@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 1200 552" role="img" aria-label="Journey timeline, Jul – Dec 2026: earlycall, Staye Production v2, multi-server security hardening with aurora-paas and aurora-sentinel, Apple Vision Pro WebXR R&amp;D, OpenClaw 2026.11 and Tianji, multi-node Aurora fleet federation, Aurora Evidence Suite launch, graduation from the University of Leeds">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4"/><stop offset="0.5" stop-color="#A277FF"/><stop offset="1" stop-color="#F0ABFC"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.6 0; 0.6 0; -0.6 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="numg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#A277FF"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C1124"/><stop offset="1" stop-color="#111833"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#A277FF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.08" cy="0" r="0.8">
+      <stop offset="0" stop-color="#A277FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#A277FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.95" cy="1" r="0.8">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8EA2FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="550" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="1" y="1" width="1198" height="550" rx="18" fill="url(#surface)"/>
+    <rect x="1" y="1" width="1198" height="550" fill="url(#grid)"/>
+    <rect x="1" y="1" width="1198" height="550" fill="url(#glowL)"/>
+    <rect x="1" y="1" width="1198" height="550" fill="url(#glowR)"/>
+    <text x="36" y="42" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" letter-spacing="2.4" fill="#98A3CC">TIMELINE · 时间线</text>
+    <text x="1164" y="42" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="13" letter-spacing="1.6" fill="#6F7BA6">2026.07 → 2026.12 · 8 MILESTONES</text>
+    <line x1="36" y1="56" x2="1164" y2="56" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <line x1="176" y1="98.0" x2="176" y2="142.0" stroke="url(#accent)" stroke-width="2" opacity="0.4"/>
+    <text x="148" y="96.0" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" font-weight="600" fill="#F4F6FF">2026.12</text>
+    <circle cx="176" cy="90.0" r="8" fill="#5EEAD4" opacity="0.18"/>
+    <circle cx="176" cy="90.0" r="4" fill="#5EEAD4"/>
+    <text x="206" y="87.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#F4F6FF">Shipped earlycall &amp; Interactive Explorer</text>
+    <text x="206" y="111.0" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" fill="#98A3CC">40% avg savings · 4,816 SWE-bench Verified races</text>
+    <line x1="176" y1="158.0" x2="176" y2="202.0" stroke="url(#accent)" stroke-width="2" opacity="0.4"/>
+    <text x="148" y="156.0" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" font-weight="600" fill="#F4F6FF">2026.12</text>
+    <circle cx="176" cy="150.0" r="8" fill="#A277FF" opacity="0.18"/>
+    <circle cx="176" cy="150.0" r="4" fill="#B9A3FF"/>
+    <text x="206" y="147.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#F4F6FF">Staye Production v2 &amp; Dual-Region WAL</text>
+    <text x="206" y="171.0" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" fill="#98A3CC">3-rail live payments · SG + London Neon PG 18 WAL</text>
+    <line x1="206" y1="120" x2="1164" y2="120" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <line x1="176" y1="218.0" x2="176" y2="262.0" stroke="url(#accent)" stroke-width="2" opacity="0.4"/>
+    <text x="148" y="216.0" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" font-weight="600" fill="#F4F6FF">2026.12</text>
+    <circle cx="176" cy="210.0" r="8" fill="#F0ABFC" opacity="0.18"/>
+    <circle cx="176" cy="210.0" r="4" fill="#F0ABFC"/>
+    <text x="206" y="207.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#F4F6FF">Multi-Server Security Hardening, aurora-paas &amp; aurora-sentinel</text>
+    <text x="206" y="231.0" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" fill="#98A3CC">systemd-isolated deploy CLI · 24/7 6-node monitor</text>
+    <line x1="206" y1="180" x2="1164" y2="180" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <line x1="176" y1="278.0" x2="176" y2="322.0" stroke="url(#accent)" stroke-width="2" opacity="0.4"/>
+    <text x="148" y="276.0" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" font-weight="600" fill="#F4F6FF">2026.12</text>
+    <circle cx="176" cy="270.0" r="8" fill="#5EEAD4" opacity="0.18"/>
+    <circle cx="176" cy="270.0" r="4" fill="#5EEAD4"/>
+    <text x="206" y="267.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#F4F6FF">Apple Vision Pro WebXR &amp; Spatial HUD R&amp;D</text>
+    <text x="206" y="291.0" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" fill="#98A3CC">90 fps · 25-joint hand-tracking · Three.js</text>
+    <line x1="206" y1="240" x2="1164" y2="240" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <line x1="176" y1="338.0" x2="176" y2="382.0" stroke="url(#accent)" stroke-width="2" opacity="0.4"/>
+    <text x="148" y="336.0" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" font-weight="600" fill="#F4F6FF">2026.11</text>
+    <circle cx="176" cy="330.0" r="8" fill="#A277FF" opacity="0.18"/>
+    <circle cx="176" cy="330.0" r="4" fill="#B9A3FF"/>
+    <text x="206" y="327.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#F4F6FF">OpenClaw 2026.11 Upgrade &amp; Tianji Offline Release</text>
+    <text x="206" y="351.0" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" fill="#98A3CC">100+ skills aligned · Tianji 19★ · 3⑂</text>
+    <line x1="206" y1="300" x2="1164" y2="300" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <line x1="176" y1="398.0" x2="176" y2="442.0" stroke="url(#accent)" stroke-width="2" opacity="0.4"/>
+    <text x="148" y="396.0" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" font-weight="600" fill="#F4F6FF">2026.09</text>
+    <circle cx="176" cy="390.0" r="8" fill="#F0ABFC" opacity="0.18"/>
+    <circle cx="176" cy="390.0" r="4" fill="#F0ABFC"/>
+    <text x="206" y="387.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#F4F6FF">Multi-Node Aurora Fleet Federation</text>
+    <text x="206" y="411.0" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" fill="#98A3CC">macOS 小雨 + Tokyo cloud 小恋 · Tailscale mesh</text>
+    <line x1="206" y1="360" x2="1164" y2="360" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <line x1="176" y1="458.0" x2="176" y2="502.0" stroke="url(#accent)" stroke-width="2" opacity="0.4"/>
+    <text x="148" y="456.0" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" font-weight="600" fill="#F4F6FF">2026.08</text>
+    <circle cx="176" cy="450.0" r="8" fill="#5EEAD4" opacity="0.18"/>
+    <circle cx="176" cy="450.0" r="4" fill="#5EEAD4"/>
+    <text x="206" y="447.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#F4F6FF">Aurora Evidence Suite Launch</text>
+    <text x="206" y="471.0" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" fill="#98A3CC">9 local-first agent trust repos · 102K+ KB / 241K+ vectors</text>
+    <line x1="206" y1="420" x2="1164" y2="420" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="148" y="516.0" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" font-weight="600" fill="#F4F6FF">2026.07</text>
+    <circle cx="176" cy="510.0" r="8" fill="#A277FF" opacity="0.18"/>
+    <circle cx="176" cy="510.0" r="4" fill="#B9A3FF"/>
+    <text x="206" y="507.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" fill="#F4F6FF">Graduated — University of Leeds</text>
+    <text x="206" y="531.0" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" fill="#98A3CC">BSc (Hons) CS with AI · Class II Division i / 2:1</text>
+    <line x1="206" y1="480" x2="1164" y2="480" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <rect x="1" y="548" width="1198" height="3" fill="url(#accent)" opacity="0.85"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="550" rx="18" fill="none" stroke="url(#border)" stroke-width="1.4"/>
+</svg>
