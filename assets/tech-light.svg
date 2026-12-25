@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-label="Tech architecture: AI &amp; Agent Systems — MCP, ACP, RAG, Agent Memory, Multi-Agent Orchestration, LLM Evaluation, Ollama, LoRA / Unsloth. Core Languages &amp; Web — Python, TypeScript, JavaScript, React, Next.js, Node.js, Vite, Tailwind CSS. Infra, Data &amp; Tooling — PostgreSQL, Prisma, Redis, FastAPI, Django, Docker, Linux, Git, GitHub.">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D9488"/><stop offset="0.5" stop-color="#7C3AED"/><stop offset="1" stop-color="#C026D3"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D9488" stop-opacity="0.36"/>
+      <stop offset="0.5" stop-color="#7C3AED" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#C026D3" stop-opacity="0.36"/>
+    </linearGradient>
+    <linearGradient id="surf0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F5FF"/></linearGradient>
+    <linearGradient id="surf1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F5FF"/></linearGradient>
+    <linearGradient id="surf2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F5FF"/></linearGradient>
+  </defs>
+  <rect x="0.6" y="0.6" width="388.1333333333333" height="390.8" rx="18" fill="url(#surf0)"/>
+    <rect x="0.6" y="0.6" width="388.1333333333333" height="390.8" rx="18" fill="none" stroke="url(#border)" stroke-width="1.2"/>
+    <rect x="0.6" y="26" width="3" height="34" rx="1.5" fill="#6D28D9"/>
+    <text x="26.0" y="42" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" font-weight="600" letter-spacing="2.2" fill="#6D28D9">AI &amp; AGENT SYSTEMS</text>
+    <text x="26.0" y="64" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#7C78A0" letter-spacing="1.5">AI 与 Agent 系统</text>
+    <line x1="26.0" y1="82" x2="363.3333333333333" y2="82" stroke="#5B4BC4" stroke-opacity="0.16"/>
+    <rect x="26.0" y="100" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="44.0" cy="122.0" r="3.5" fill="#6D28D9" opacity="0.9"/>
+    <text x="58.0" y="127.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">MCP</text>
+    <rect x="200.7" y="100" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="218.7" cy="122.0" r="3.5" fill="#6D28D9" opacity="0.9"/>
+    <text x="232.7" y="127.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">ACP</text>
+    <rect x="26.0" y="156" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="44.0" cy="178.0" r="3.5" fill="#6D28D9" opacity="0.9"/>
+    <text x="58.0" y="183.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">RAG</text>
+    <rect x="200.7" y="156" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="218.7" cy="178.0" r="3.5" fill="#6D28D9" opacity="0.9"/>
+    <text x="232.7" y="183.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Agent Memory</text>
+    <rect x="26.0" y="212" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="44.0" cy="234.0" r="3.5" fill="#6D28D9" opacity="0.9"/>
+    <text x="58.0" y="239.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Ollama</text>
+    <rect x="200.7" y="212" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="218.7" cy="234.0" r="3.5" fill="#6D28D9" opacity="0.9"/>
+    <text x="232.7" y="239.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">LoRA / Unsloth</text>
+    <rect x="26.0" y="268" width="337.3" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="44.0" cy="290.0" r="3.5" fill="#6D28D9" opacity="0.9"/>
+    <text x="58.0" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Multi-Agent Orchestration</text>
+    <rect x="26.0" y="324" width="337.3" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="44.0" cy="346.0" r="3.5" fill="#6D28D9" opacity="0.9"/>
+    <text x="58.0" y="351.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">LLM Evaluation</text><rect x="405.93333333333334" y="0.6" width="388.1333333333333" height="390.8" rx="18" fill="url(#surf1)"/>
+    <rect x="405.93333333333334" y="0.6" width="388.1333333333333" height="390.8" rx="18" fill="none" stroke="url(#border)" stroke-width="1.2"/>
+    <rect x="405.93333333333334" y="26" width="3" height="34" rx="1.5" fill="#0F766E"/>
+    <text x="431.3333333333333" y="42" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" font-weight="600" letter-spacing="2.2" fill="#0F766E">CORE LANGUAGES &amp; WEB</text>
+    <text x="431.3333333333333" y="64" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#7C78A0" letter-spacing="1.5">核心语言与 Web</text>
+    <line x1="431.3333333333333" y1="82" x2="768.6666666666666" y2="82" stroke="#5B4BC4" stroke-opacity="0.16"/>
+    <rect x="431.3" y="100" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="449.3" cy="122.0" r="3.5" fill="#0F766E" opacity="0.9"/>
+    <text x="463.3" y="127.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Python</text>
+    <rect x="606.0" y="100" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="624.0" cy="122.0" r="3.5" fill="#0F766E" opacity="0.9"/>
+    <text x="638.0" y="127.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">TypeScript</text>
+    <rect x="431.3" y="156" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="449.3" cy="178.0" r="3.5" fill="#0F766E" opacity="0.9"/>
+    <text x="463.3" y="183.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">JavaScript</text>
+    <rect x="606.0" y="156" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="624.0" cy="178.0" r="3.5" fill="#0F766E" opacity="0.9"/>
+    <text x="638.0" y="183.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">React</text>
+    <rect x="431.3" y="212" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="449.3" cy="234.0" r="3.5" fill="#0F766E" opacity="0.9"/>
+    <text x="463.3" y="239.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Next.js</text>
+    <rect x="606.0" y="212" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="624.0" cy="234.0" r="3.5" fill="#0F766E" opacity="0.9"/>
+    <text x="638.0" y="239.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Node.js</text>
+    <rect x="431.3" y="268" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="449.3" cy="290.0" r="3.5" fill="#0F766E" opacity="0.9"/>
+    <text x="463.3" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Vite</text>
+    <rect x="606.0" y="268" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="624.0" cy="290.0" r="3.5" fill="#0F766E" opacity="0.9"/>
+    <text x="638.0" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Tailwind CSS</text><rect x="811.2666666666667" y="0.6" width="388.1333333333333" height="390.8" rx="18" fill="url(#surf2)"/>
+    <rect x="811.2666666666667" y="0.6" width="388.1333333333333" height="390.8" rx="18" fill="none" stroke="url(#border)" stroke-width="1.2"/>
+    <rect x="811.2666666666667" y="26" width="3" height="34" rx="1.5" fill="#A21CAF"/>
+    <text x="836.6666666666666" y="42" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" font-weight="600" letter-spacing="2.2" fill="#A21CAF">INFRA, DATA &amp; TOOLING</text>
+    <text x="836.6666666666666" y="64" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#7C78A0" letter-spacing="1.5">基础设施、数据与工具</text>
+    <line x1="836.6666666666666" y1="82" x2="1174.0" y2="82" stroke="#5B4BC4" stroke-opacity="0.16"/>
+    <rect x="836.7" y="100" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="854.7" cy="122.0" r="3.5" fill="#A21CAF" opacity="0.9"/>
+    <text x="868.7" y="127.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">PostgreSQL</text>
+    <rect x="1011.3" y="100" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="1029.3" cy="122.0" r="3.5" fill="#A21CAF" opacity="0.9"/>
+    <text x="1043.3" y="127.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Prisma</text>
+    <rect x="836.7" y="156" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="854.7" cy="178.0" r="3.5" fill="#A21CAF" opacity="0.9"/>
+    <text x="868.7" y="183.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Redis</text>
+    <rect x="1011.3" y="156" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="1029.3" cy="178.0" r="3.5" fill="#A21CAF" opacity="0.9"/>
+    <text x="1043.3" y="183.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">FastAPI</text>
+    <rect x="836.7" y="212" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="854.7" cy="234.0" r="3.5" fill="#A21CAF" opacity="0.9"/>
+    <text x="868.7" y="239.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Django</text>
+    <rect x="1011.3" y="212" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="1029.3" cy="234.0" r="3.5" fill="#A21CAF" opacity="0.9"/>
+    <text x="1043.3" y="239.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Docker</text>
+    <rect x="836.7" y="268" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="854.7" cy="290.0" r="3.5" fill="#A21CAF" opacity="0.9"/>
+    <text x="868.7" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Linux</text>
+    <rect x="1011.3" y="268" width="162.7" height="44" rx="12" fill="#6D5BD0" fill-opacity="0.06" stroke="#6D5BD0" stroke-opacity="0.22"/>
+    <circle cx="1029.3" cy="290.0" r="3.5" fill="#A21CAF" opacity="0.9"/>
+    <text x="1043.3" y="295.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#2E2A55">Git · GitHub</text>
+</svg>

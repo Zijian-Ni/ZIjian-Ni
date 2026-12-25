@@ -1,0 +1,28 @@
+{
+  "_updated": "2026-12-25",
+  "agent-replay": {
+    "forks": 0,
+    "language": "TypeScript",
+    "stars": 1
+  },
+  "aurora-qa": {
+    "forks": 0,
+    "language": "TypeScript",
+    "stars": 1
+  },
+  "awesome-ai-agents-2026": {
+    "forks": 143,
+    "language": "Python",
+    "stars": 262
+  },
+  "earlycall": {
+    "forks": 0,
+    "language": "Python",
+    "stars": 0
+  },
+  "tianji": {
+    "forks": 3,
+    "language": "Python",
+    "stars": 19
+  }
+}

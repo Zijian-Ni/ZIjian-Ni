@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Zijian Ni — CS with AI @ University of Leeds — AI Agent Architect — Building Aurora Universe">
+  <title>Zijian Ni · Aurora Universe</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F7FF"/><stop offset="0.55" stop-color="#F1F0FF"/><stop offset="1" stop-color="#E8F6F5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D9488"/><stop offset="0.5" stop-color="#7C3AED"/><stop offset="1" stop-color="#C026D3"/><animateTransform attributeName="gradientTransform" type="translate" values="-0.6 0; 0.6 0; -0.6 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="nameg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#141033"/><stop offset="0.7" stop-color="#141033"/><stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="band0" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset="0.3" stop-color="#34D399" stop-opacity="1"/>
+      <stop offset="0.65" stop-color="#22D3EE" stop-opacity="0.9"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="band1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0"/><stop offset="0.3" stop-color="#A277FF" stop-opacity="1"/>
+      <stop offset="0.65" stop-color="#C084FC" stop-opacity="0.9"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="band2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset="0.3" stop-color="#818CF8" stop-opacity="1"/>
+      <stop offset="0.65" stop-color="#A277FF" stop-opacity="0.9"/><stop offset="1" stop-color="#A277FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.3"/>
+      <stop offset="0.6" stop-color="#0D9488" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#E9D5FF"/><stop offset="0.55" stop-color="#7C3AED"/><stop offset="1" stop-color="#7C3AED"/>
+    </radialGradient>
+    <filter id="blur1" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="blur2" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="38"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#5B5BD6" stroke-opacity="0.06999999999999999" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="0" y="0" width="1200" height="380" rx="22"/></clipPath>
+    <style>
+      .tw { animation-name: tw; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+      @keyframes tw { 0%, 100% { opacity: 0.15; } 50% { opacity: 1; } }
+      .b0 { animation: drift0 16s ease-in-out infinite; }
+      .b1 { animation: drift1 22s ease-in-out infinite; }
+      .b2 { animation: drift2 19s ease-in-out infinite; }
+      @keyframes drift0 { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(-70px, 14px); } }
+      @keyframes drift1 { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(80px, -12px); } }
+      @keyframes drift2 { 0%, 100% { transform: translate(0px, 0px) scaleY(1); } 50% { transform: translate(-40px, 10px) scaleY(1.18); } }
+      .orbitA { transform-box: view-box; transform-origin: 930px 186px; animation: spin 48s linear infinite; }
+      .orbitB { transform-box: view-box; transform-origin: 930px 186px; animation: spinR 72s linear infinite; }
+      .orbitC { transform-box: view-box; transform-origin: 930px 186px; animation: spin 110s linear infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinR { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 4.5s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
+      .scan { animation: scan 7s linear infinite; }
+      @keyframes scan { 0% { transform: translateX(-260px); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(1200px); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .tw, .b0, .b1, .b2, .orbitA, .orbitB, .orbitC, .pulse, .scan { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+
+    <g filter="url(#blur2)" opacity="0.28">
+      <path class="b2" d="M-100 70 C 200 -10, 420 120, 700 40 S 1100 90, 1320 20 L 1320 150 C 1000 210, 760 120, 480 190 S 120 130, -100 200 Z" fill="url(#band2)"/>
+    </g>
+    <g filter="url(#blur1)" opacity="0.42">
+      <path class="b0" d="M-120 250 C 160 170, 380 300, 640 220 S 1040 260, 1320 190 L 1320 300 C 1020 360, 720 290, 440 350 S 80 300, -120 360 Z" fill="url(#band0)"/>
+    </g>
+    <g filter="url(#blur1)" opacity="0.36">
+      <path class="b1" d="M-120 310 C 220 250, 460 350, 720 290 S 1080 330, 1320 270 L 1320 400 L -120 400 Z" fill="url(#band1)"/>
+    </g>
+
+    <g><circle cx="288" cy="83" r="1.06" fill="#6D5BD0" opacity="0.20" class="tw" style="animation-duration:5.4s;animation-delay:-4.2s"/><circle cx="861" cy="31" r="0.88" fill="#6D5BD0" opacity="0.28"/><circle cx="622" cy="193" r="1.11" fill="#6D5BD0" opacity="0.21"/><circle cx="879" cy="232" r="0.65" fill="#6D5BD0" opacity="0.19" class="tw" style="animation-duration:3.0s;animation-delay:-2.9s"/><circle cx="434" cy="277" r="1.65" fill="#6D5BD0" opacity="0.28"/><circle cx="931" cy="10" r="0.88" fill="#6D5BD0" opacity="0.42"/><circle cx="901" cy="281" r="1.54" fill="#6D5BD0" opacity="0.33" class="tw" style="animation-duration:4.3s;animation-delay:-3.0s"/><circle cx="495" cy="76" r="1.40" fill="#6D5BD0" opacity="0.22"/><circle cx="43" cy="208" r="1.12" fill="#6D5BD0" opacity="0.22"/><circle cx="197" cy="12" r="1.27" fill="#6D5BD0" opacity="0.32" class="tw" style="animation-duration:3.8s;animation-delay:-3.7s"/><circle cx="243" cy="163" r="0.85" fill="#6D5BD0" opacity="0.20"/><circle cx="838" cy="294" r="0.63" fill="#6D5BD0" opacity="0.27" class="tw" style="animation-duration:4.0s;animation-delay:-4.0s"/><circle cx="383" cy="293" r="1.32" fill="#6D5BD0" opacity="0.35"/><circle cx="458" cy="49" r="1.10" fill="#6D5BD0" opacity="0.35"/><circle cx="1094" cy="68" r="1.39" fill="#6D5BD0" opacity="0.27"/><circle cx="283" cy="157" r="1.47" fill="#6D5BD0" opacity="0.35"/><circle cx="663" cy="29" r="1.61" fill="#6D5BD0" opacity="0.30"/><circle cx="432" cy="21" r="0.60" fill="#6D5BD0" opacity="0.43" class="tw" style="animation-duration:2.9s;animation-delay:-2.9s"/><circle cx="517" cy="116" r="1.80" fill="#6D5BD0" opacity="0.29"/><circle cx="180" cy="195" r="1.23" fill="#6D5BD0" opacity="0.32"/><circle cx="602" cy="124" r="1.42" fill="#6D5BD0" opacity="0.31"/><circle cx="765" cy="202" r="1.52" fill="#6D5BD0" opacity="0.20"/><circle cx="861" cy="187" r="1.32" fill="#6D5BD0" opacity="0.41" class="tw" style="animation-duration:5.3s;animation-delay:-0.4s"/><circle cx="167" cy="218" r="1.85" fill="#6D5BD0" opacity="0.41"/><circle cx="271" cy="122" r="0.97" fill="#6D5BD0" opacity="0.22"/><circle cx="784" cy="268" r="1.38" fill="#6D5BD0" opacity="0.18" class="tw" style="animation-duration:5.7s;animation-delay:-0.3s"/><circle cx="1193" cy="161" r="0.78" fill="#6D5BD0" opacity="0.33"/><circle cx="183" cy="61" r="0.96" fill="#6D5BD0" opacity="0.35" class="tw" style="animation-duration:3.0s;animation-delay:-3.4s"/><circle cx="578" cy="53" r="1.03" fill="#6D5BD0" opacity="0.24"/><circle cx="783" cy="249" r="0.85" fill="#6D5BD0" opacity="0.34" class="tw" style="animation-duration:2.6s;animation-delay:-3.3s"/><circle cx="617" cy="180" r="1.59" fill="#6D5BD0" opacity="0.36"/><circle cx="925" cy="210" r="0.76" fill="#6D5BD0" opacity="0.24"/><circle cx="832" cy="268" r="1.73" fill="#6D5BD0" opacity="0.45"/><circle cx="1129" cy="282" r="1.17" fill="#6D5BD0" opacity="0.36" class="tw" style="animation-duration:3.8s;animation-delay:-2.4s"/><circle cx="460" cy="140" r="1.20" fill="#6D5BD0" opacity="0.35"/><circle cx="769" cy="82" r="1.89" fill="#6D5BD0" opacity="0.24" class="tw" style="animation-duration:4.7s;animation-delay:-4.1s"/><circle cx="964" cy="23" r="1.83" fill="#6D5BD0" opacity="0.25"/><circle cx="550" cy="297" r="0.94" fill="#6D5BD0" opacity="0.32"/><circle cx="1055" cy="28" r="1.21" fill="#6D5BD0" opacity="0.43"/><circle cx="682" cy="259" r="1.63" fill="#6D5BD0" opacity="0.20"/><circle cx="644" cy="251" r="1.58" fill="#6D5BD0" opacity="0.21"/><circle cx="1118" cy="241" r="1.12" fill="#6D5BD0" opacity="0.45"/><circle cx="1111" cy="142" r="1.50" fill="#6D5BD0" opacity="0.34"/><circle cx="174" cy="8" r="0.75" fill="#6D5BD0" opacity="0.42"/><circle cx="1058" cy="128" r="1.06" fill="#6D5BD0" opacity="0.24" class="tw" style="animation-duration:5.6s;animation-delay:-1.5s"/><circle cx="67" cy="57" r="1.02" fill="#6D5BD0" opacity="0.41"/><circle cx="788" cy="291" r="0.84" fill="#6D5BD0" opacity="0.21" class="tw" style="animation-duration:3.3s;animation-delay:-3.5s"/><circle cx="4" cy="132" r="1.40" fill="#6D5BD0" opacity="0.29" class="tw" style="animation-duration:6.5s;animation-delay:-2.4s"/><circle cx="1003" cy="206" r="1.63" fill="#6D5BD0" opacity="0.28" class="tw" style="animation-duration:5.3s;animation-delay:-4.4s"/><circle cx="570" cy="141" r="0.96" fill="#6D5BD0" opacity="0.36" class="tw" style="animation-duration:4.5s;animation-delay:-1.5s"/><circle cx="273" cy="127" r="1.56" fill="#6D5BD0" opacity="0.26"/><circle cx="77" cy="237" r="0.88" fill="#6D5BD0" opacity="0.42"/><circle cx="850" cy="84" r="1.58" fill="#6D5BD0" opacity="0.40"/><circle cx="622" cy="160" r="1.86" fill="#6D5BD0" opacity="0.38"/><circle cx="370" cy="176" r="1.66" fill="#6D5BD0" opacity="0.39"/><circle cx="472" cy="2" r="0.83" fill="#6D5BD0" opacity="0.19"/><circle cx="638" cy="246" r="0.91" fill="#6D5BD0" opacity="0.42" class="tw" style="animation-duration:4.9s;animation-delay:-3.3s"/><circle cx="1135" cy="111" r="1.11" fill="#6D5BD0" opacity="0.41"/><circle cx="1110" cy="177" r="1.10" fill="#6D5BD0" opacity="0.28" class="tw" style="animation-duration:6.4s;animation-delay:-1.7s"/><circle cx="612" cy="0" r="0.84" fill="#6D5BD0" opacity="0.18" class="tw" style="animation-duration:2.6s;animation-delay:-3.6s"/><circle cx="450" cy="61" r="1.72" fill="#6D5BD0" opacity="0.29" class="tw" style="animation-duration:4.1s;animation-delay:-5.0s"/><circle cx="202" cy="125" r="1.43" fill="#6D5BD0" opacity="0.24"/><circle cx="686" cy="118" r="1.29" fill="#6D5BD0" opacity="0.21" class="tw" style="animation-duration:4.5s;animation-delay:-0.4s"/><circle cx="331" cy="98" r="0.67" fill="#6D5BD0" opacity="0.30" class="tw" style="animation-duration:4.8s;animation-delay:-3.4s"/><circle cx="727" cy="255" r="1.60" fill="#6D5BD0" opacity="0.44" class="tw" style="animation-duration:6.3s;animation-delay:-1.1s"/><circle cx="839" cy="78" r="1.78" fill="#6D5BD0" opacity="0.36"/><circle cx="911" cy="161" r="1.62" fill="#6D5BD0" opacity="0.38"/><circle cx="852" cy="136" r="1.39" fill="#6D5BD0" opacity="0.26"/><circle cx="486" cy="182" r="0.99" fill="#6D5BD0" opacity="0.42"/><circle cx="962" cy="156" r="1.83" fill="#6D5BD0" opacity="0.19"/></g>
+
+    <g font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+      <g transform="translate(72 76)">
+        <rect x="0" y="-14" width="238" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.22"/>
+        <circle cx="17" cy="0" r="4" fill="#0D9488" class="pulse"/>
+        <text x="31" y="4.5" font-size="12" letter-spacing="2.6" fill="#2E2A55" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace">AURORA UNIVERSE · 极光宇宙</text>
+      </g>
+
+      <text x="70" y="184" font-size="80" font-weight="700" letter-spacing="3" fill="url(#nameg)">ZIJIAN NI</text>
+      <rect x="74" y="204" width="220" height="4" rx="2" fill="url(#accent)"/>
+
+      <text x="72" y="250" font-size="24" font-weight="500" fill="#2E2A55">CS with AI @ University of Leeds</text>
+      <text x="72" y="287" font-size="19" fill="#5B5680"><tspan fill="#6D28D9" font-weight="600">AI Agent Architect</tspan><tspan dx="12" fill="#7C78A0">·</tspan><tspan dx="12">Building Aurora Universe 🌌</tspan></text>
+      <text x="72" y="326" font-size="15" fill="#5B5680" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" letter-spacing="0.5">philiapedia.com</text>
+    </g>
+
+    <g>
+      <circle cx="930" cy="186" r="170" fill="url(#halo)"/>
+      <circle cx="930" cy="186" r="150" fill="#FFFFFF" fill-opacity="0.35" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <g class="orbitC">
+        <circle cx="930" cy="186" r="150" fill="none" stroke="#7C6FD6" stroke-opacity="0.22" stroke-dasharray="2 9"/>
+      </g>
+      <g class="orbitB">
+        <ellipse cx="930" cy="186" rx="124" ry="70" transform="rotate(-24 930 186)" fill="none" stroke="#7C6FD6" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="806" cy="186" r="5" fill="#C026D3" transform="rotate(-24 930 186)"/>
+        <circle cx="1000" cy="186" r="3.5" fill="#7C3AED" transform="rotate(-24 930 186)"/>
+      </g>
+      <g class="orbitA">
+        <circle cx="930" cy="186" r="96" fill="none" stroke="#7C6FD6" stroke-opacity="0.55" stroke-width="1.2"/>
+        <circle cx="930" cy="90" r="6.5" fill="#0D9488"/>
+        <circle cx="930" cy="90" r="12" fill="#0D9488" opacity="0.22"/>
+        <circle cx="1026" cy="186" r="4.5" fill="#7C3AED"/>
+        <circle cx="882" cy="269" r="3.5" fill="#C026D3"/>
+      </g>
+      <circle cx="930" cy="186" r="46" fill="#7C3AED" opacity="0.18" filter="url(#soft)" class="pulse"/>
+      <circle cx="930" cy="186" r="30" fill="url(#core)"/>
+      <ellipse cx="930" cy="186" rx="52" ry="14" transform="rotate(-18 930 186)" fill="none" stroke="#E9D5FF" stroke-opacity="0.7" stroke-width="1.4"/>
+    </g>
+    <text x="930" y="362" text-anchor="middle" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="11" letter-spacing="2.4" fill="#7C78A0">AURORA · MULTI-AGENT MESH</text>
+
+    <rect x="0" y="376" width="1200" height="4" fill="url(#accent)" opacity="0.9"/>
+    <rect class="scan" x="0" y="376" width="180" height="4" fill="#FFFFFF" opacity="0.7" filter="url(#soft)"/>
+    <rect x="0.5" y="0.5" width="1199" height="379" rx="22" fill="none" stroke="#FFFFFF" stroke-opacity="0.0"/>
+    <rect x="0.5" y="0.5" width="1199" height="379" rx="22" fill="none" stroke="#5B4BC4" stroke-opacity="0.18"/>
+  </g>
+</svg>

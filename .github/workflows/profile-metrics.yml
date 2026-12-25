@@ -1,0 +1,102 @@
+# Refreshes the dynamic parts of the profile README every day:
+#   1. featured-project SVG cards (live star / fork counts)  -> committed to main
+#   2. contribution snake + 3D contribution graphs           -> committed to the "output" branch
+# Everything is served from this repository, so nothing depends on a
+# third-party stats host.
+#
+# After adding this file: Actions -> "Profile metrics" -> Run workflow (first run).
+# If the push is rejected, set Settings -> Actions -> General -> Workflow permissions
+# to "Read and write permissions".
+
+name: Profile metrics
+
+on:
+  schedule:
+    - cron: "0 19 * * *" # 03:00 Asia/Shanghai
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-metrics.yml"
+      - ".github/aurora-3d-settings.json"
+      - ".github/scripts/update_cards.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Refresh featured-project cards with live star / fork counts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/update_cards.py
+
+      - name: Commit updated cards to main
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cards
+          if git diff --cached --quiet; then
+            echo "Project cards are already up to date."
+          else
+            git commit -m "chore: refresh project card stats"
+            git push origin HEAD:main
+          fi
+
+      - name: Generate contribution snake (SVG only)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=7c3aed&color_dots=e6e3f7,99f6e4,2dd4bf,8b5cf6,6d28d9
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=c4b5fd&color_dots=161c33,155e63,2dd4bf,8b5cf6,e879f9
+
+      - name: Generate 3D contribution graphs (Aurora palette)
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/aurora-3d-settings.json
+
+      - name: Publish generated SVGs to the output branch
+        run: |
+          set -euo pipefail
+          stage="$(mktemp -d)"
+          cp dist/github-snake.svg dist/github-snake-dark.svg "$stage/"
+          cp profile-3d-contrib/profile-aurora-dark.svg profile-3d-contrib/profile-aurora-light.svg "$stage/"
+          for f in github-snake.svg github-snake-dark.svg profile-aurora-dark.svg profile-aurora-light.svg; do
+            test -s "$stage/$f" || { echo "missing $f"; exit 1; }
+            grep -q "<svg" "$stage/$f" || { echo "$f is not an SVG"; exit 1; }
+          done
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin output >/dev/null 2>&1; then
+            git fetch origin output
+            git checkout -B output origin/output
+          else
+            git checkout --orphan output
+            git rm -rf --quiet . || true
+          fi
+
+          cp "$stage"/*.svg .
+          git add github-snake.svg github-snake-dark.svg profile-aurora-dark.svg profile-aurora-light.svg
+          if git diff --cached --quiet; then
+            echo "Contribution graphics are already up to date."
+          else
+            git commit -m "chore: refresh profile contribution graphics"
+            git push origin output
+          fi
