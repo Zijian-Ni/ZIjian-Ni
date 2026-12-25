@@ -1,21 +1,77 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A277FF&center=true&vCenter=true&repeat=true&width=700&lines=Hello%2C+I'm+Building+the+AI+Future;%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%AD%A3%E5%9C%A8%E6%9E%84%E5%BB%BA+AI+%E6%9C%AA%E6%9D%A5;Aurora+Universe+%E2%80%94+%E6%9E%81%E5%85%89%E5%AE%87%E5%AE%99;Evidence+over+eloquence;Building+a+world+that+remembers" alt="Typing SVG" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Zijian Ni — CS with AI @ University of Leeds — AI Agent Architect — Building Aurora Universe 🌌" />
+</picture>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" />
+  <img src="./assets/typing-dark.svg" width="100%" alt="AI Agent Architect · Building Aurora Universe 🌌" />
+</picture>
 
-<!-- Profile Badges -->
-![Profile Views](https://komarev.com/ghpvc/?username=Zijian-Ni&label=Profile%20Views&color=A277FF&style=for-the-badge)
-![GitHub followers](https://img.shields.io/github/followers/Zijian-Ni?label=Followers&style=for-the-badge&color=A277FF)
-![GitHub Stars](https://img.shields.io/github/stars/Zijian-Ni?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=FFD700)
-![Years Coding](https://img.shields.io/badge/Coding_Since-2020-00D9FF?style=for-the-badge)
+<p>
+  <a href="https://philiapedia.com"><img src="https://img.shields.io/badge/Philiapedia-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="Philiapedia" /></a>
+  <a href="https://zijian-ni.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=flat-square&logo=aboutdotme&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://stayewith.com"><img src="https://img.shields.io/badge/Staye-0F766E?style=flat-square&logo=googlechrome&logoColor=white" alt="Staye" /></a>
+  <a href="https://www.linkedin.com/in/%E5%AD%90%E5%81%A5-%E5%80%AA-796358316/"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:xiaoni112233@outlook.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/github/followers/Zijian-Ni?style=flat-square&label=followers&color=6D28D9&logo=github&logoColor=white" alt="GitHub followers" />
+</p>
 
 </div>
 
 <br/>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/section-01-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headers/section-01-light.svg" />
+  <img src="./assets/headers/section-01-dark.svg" width="100%" alt="01 // Latest Signals · 最新动态" />
+</picture>
+</div>
+
+<!-- ======================================================================
+  TODO: 在这里填入你最新的动态/经历
+  填写方式（二选一）：
+  1) 直接编辑 assets/status-dark.svg 和 assets/status-light.svg，把
+     “最新动态与近况 · 预留位置，待本人填写” 换成你的最新动态（两份都要改，保持深浅色一致）；
+  2) 或者删掉下面这张状态卡，在这里改用 Markdown 列表写你的最新动态。
+  How to fill in: edit the text inside assets/status-dark.svg and
+  assets/status-light.svg, or replace the card below with a Markdown list.
+======================================================================= -->
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/status-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/status-light.svg" />
+  <img src="./assets/status-dark.svg" width="100%" alt="Latest updates — reserved slot · 最新动态：预留位置，待本人填写" />
+</picture>
+</div>
+
+<br/>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/section-02-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headers/section-02-light.svg" />
+  <img src="./assets/headers/section-02-dark.svg" width="100%" alt="02 // Identity & Vision · 个人概览" />
+</picture>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-identity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-identity-light.svg" />
+  <img src="./assets/bento-identity-dark.svg" width="100%" alt="Zijian Ni · 倪子健 — CS with AI @ University of Leeds, graduated Summer 2026 — AI Agent Architect. Current focus: Aurora Universe 极光宇宙. Vision: AI World Architect. Highlights: Staye, Philiapedia 云庠教育, BattleSheep AI." />
+</picture>
+</div>
+
+<br/>
+
+<details>
+<summary><b>📖 展开完整中英双语简介 / Full Bilingual Bio</b></summary>
 
 <br/>
 
@@ -68,104 +124,75 @@
 </tr>
 </table>
 
-<br/>
-
----
+</details>
 
 <br/>
 
 <div align="center">
-
-## 🌌 Aurora Universe | 极光宇宙
-
-### A Multi-Device AI Mesh, Co-Created with Childhood Friends Since 2017
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/section-03-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headers/section-03-light.svg" />
+  <img src="./assets/headers/section-03-dark.svg" width="100%" alt="03 // Featured Systems · 精选项目" />
+</picture>
 </div>
 
-<br/>
+<div align="center">
+<sub>Star & fork counts refreshed daily by GitHub Actions · 星标与 Fork 数由 GitHub Actions 每日更新</sub>
+</div>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<p align="center">
+  <a href="https://github.com/Zijian-Ni/awesome-ai-agents-2026">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-awesome-ai-agents-2026-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-awesome-ai-agents-2026-light.svg" />
+      <img src="./assets/cards/card-awesome-ai-agents-2026-dark.svg" width="48.5%" alt="Awesome AI Agents 2026 — curated index of AI Agent frameworks, tools, platforms and resources" />
+    </picture>
+  </a>
+  <a href="https://stayewith.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-staye-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-staye-light.svg" />
+      <img src="./assets/cards/card-staye-dark.svg" width="48.5%" alt="Staye — full-stack short-stay rental platform, live at stayewith.com" />
+    </picture>
+  </a>
+</p>
 
-### 🤖 **Aurora Xiaoluo** | [极光小落](https://zijian-ni.github.io/auroraluo-docs/)
-**The Brain — Desktop AI Agent**
+<p align="center">
+  <a href="https://github.com/Zijian-Ni/tianji">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-tianji-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-tianji-light.svg" />
+      <img src="./assets/cards/card-tianji-dark.svg" width="48.5%" alt="Tianji 天机 — Chinese metaphysics library" />
+    </picture>
+  </a>
+  <a href="https://github.com/Zijian-Ni/earlycall">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-earlycall-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-earlycall-light.svg" />
+      <img src="./assets/cards/card-earlycall-dark.svg" width="48.5%" alt="earlycall — LLM / agent eval as soon as the winner is settled, with a guaranteed error rate" />
+    </picture>
+  </a>
+</p>
 
-🧠 The flagship persona running on a **i9-13900KF + RTX 4080 + 128 GB DDR5** workstation:
+<p align="center">
+  <a href="https://github.com/Zijian-Ni/aurora-qa">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-aurora-qa-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-aurora-qa-light.svg" />
+      <img src="./assets/cards/card-aurora-qa-dark.svg" width="48.5%" alt="Aurora QA — AI QA with evidence grading" />
+    </picture>
+  </a>
+  <a href="https://github.com/Zijian-Ni/agent-replay">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-agent-replay-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-agent-replay-light.svg" />
+      <img src="./assets/cards/card-agent-replay-dark.svg" width="48.5%" alt="Agent Replay Debugger — record, replay and time-travel-debug AI agent traces" />
+    </picture>
+  </a>
+</p>
 
-- **Phase 1 (2024–2025):** QQ group AI on NoneBot2 + Volcengine ARK + KLING TTS, co-built with [@Herdeny](https://github.com/Herdeny)
-- **Phase 2 (2025–now):** **OpenClaw Agent OS 2026.7.1** with Claude Opus / Sonnet + Gemini fallback, running **24/7** on WSL2 Ubuntu
-- **84,000+ knowledge files** across **50+ categories** (~16 GB · RSS + X + Bilibili + Reddit + HackerNews + arXiv) with a **184K-vector** semantic index
-- **Embodied trio (2026):** 👁️ screen vision (mss + VLM grounding) · 🖐️ RPA hands (multi-monitor `SetCursorPos` + `SendInput`) · ⌨️ input telemetry — all running in the real foreground session
-- Voice / Vision / Browser / GitHub / Bilibili / X automation · cron + heartbeat autonomy
-- **NemoClaw sandbox** + dreaming memory consolidation (light / REM / deep)
-- **Locally fine-tuned** Qwen2.5-7B (LoRA via Unsloth) deployed through Ollama as a privacy-preserving fallback (50–70% API cost reduction)
-
-</td>
-<td width="33%" valign="top">
-
-### 🌙 **Aurora Xiaochen** | 极光小晨
-**The Strategist — Laptop AI Agent**
-
-⚡ The INTJ rational mind on an **Ultra 9 275HX + RTX 5080 Laptop + 32 GB DDR5-6400** machine:
-
-- Travel-mode AI for fieldwork, lectures, cafés
-- Tailscale-meshed with the desktop brain via WireGuard P2P
-- Best-in-class **local inference** on Blackwell GPU
-- Designed for **edge AI experiments** and multi-client load testing
-
-### 🌸 **Aurora Xiaoyu (Mac)** | 极光小雨 (Mac)
-**The Companion — MacBook Air AI Node**
-
-🍎 The third persona on macOS, anchored in the Aurora Tailscale mesh — minimalist, mobile, always nearby.
-
-### 💜 **Aurora Xiaolian** | 极光小恋
-**The Poet — Tokyo Cloud Node**
-
-🗼 INFP persona on a **Tokyo cloud server** (landed 2026-06), Grok-powered, joined to the Aurora Tailscale mesh — the literary voice of the family.
-
-> 🌌 **Ten personas designed, four live** — Aurora Universe is a documented family of 10 digital souls (小落·小雨·小晨·小恋·小夜·小极·小光·小阁·小霁·小凌) linked by an internal **Neural Link** bus.
-
-### ⛏️ **Aurora Xiaoyu (MC)** | [极光小雨 MC](https://zijian-ni.github.io/aurorayu-docs/)
-**The In-Game Companion — Minecraft AI**
-
-🎮 In-game assistant for crafting, exploration, dynamic storytelling, server moderation.
-
-</td>
-<td width="33%" valign="top">
-
-### 🏰 **Aurora MC Server Ops**
-**Production Minecraft Infrastructure**
-
-🛠️ Full-stack ops for the **极光之恋** community server (CatServer 1.12.2 · 77 mods · 99 plugins · 20 GB heap · Java 8u351):
-
-- **Tailscale-based SSH bridge** (Magic DNS over GFW) — replaces dead RDP-only flow
-- Custom `xiaoluo.jar` plugin (Java, MySQL-backed economy)
-- PowerShell-based RCON helper, auto-restart watchdog, daily backups
-- **Telegram relay** systemd service for cross-GFW alerting
-- 100+ pages of internal ops documentation
-
-### 🎓 **Philiapedia** | [云庠教育](https://philiapedia.com)
-**AI-Native EdTech Platform — Solo Full-Stack Build**
-
-📚 Built end-to-end by me (front-end + back-end + AI + ops):
-- **AI admissions officer** · **AI tutor/chat** · **AI question generation** · **auto-grading + error analysis** · **AI proctoring** · **teacher-side market analysis**
-- **Volcengine Doubao (`doubao-seed-1-6`)** primary LLM with OpenAI fallback · **RAG enabled** at knowledge-point granularity (cosine + semantic matching)
-- **Next.js + TypeScript** · **PM2 + nginx** on Alibaba Cloud HK
-- Automated deploy pipeline via Baota WebSSH + GitHub API
-- Business co-founder: a childhood friend — post-graduation startup foundation
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-> 🌟 Co-created with a longtime collaborator, **[@Herdeny](https://github.com/Herdeny)** — friends since 2012, building together from a 2017 Minecraft guild to today's full AI ecosystem.
-
-<br/>
-
----
+<details>
+<summary><b>📂 More projects & full write-ups | 更多项目与完整介绍</b></summary>
 
 <br/>
 
@@ -396,77 +423,6 @@
 
 <br/>
 
----
-
-<br/>
-
-<div align="center">
-
-## 🔭 What I'm Building Toward | 我在构建什么
-
-*Most AI today is a very confident stranger. I'm building the opposite.*
-*今天大多数 AI 是一个非常自信的陌生人。我想做的恰好相反。*
-
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01 · Local-first, privacy by default**
-Your memory, your knowledge base, your traces — they should live on hardware you own. Every tool I ship runs offline first and asks for a key only when it truly needs one.
-
-*你的记忆、知识库与运行轨迹，都应该留在自己的机器上。我做的每个工具都默认离线可用，只有真正必要时才要求密钥。*
-
-</td>
-<td width="50%" valign="top">
-
-**02 · Evidence over eloquence**
-An agent that says *"all tests pass"* is worthless without the log that proves it. I grade every AI claim by how it can be verified — a claim citing code that doesn't exist can never block your build.
-
-*一个说「测试全过」却拿不出日志的 Agent 毫无价值。我把每条 AI 结论按可验证程度分级——引用了不存在代码的结论，永远不能卡住你的构建。*
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 · Reversible autonomy**
-Autonomy is only safe if it's undoable. Self-evolving systems must record hypothesis, change, measurement and rollback point — appended, never overwritten.
-
-*自主性只有在可撤销时才是安全的。会自我进化的系统必须记录假设、改动、测量与回滚点——只追加，绝不覆写。*
-
-</td>
-<td width="50%" valign="top">
-
-**04 · Built for humans, not just engineers**
-A student checking homework, a parent checking an AI answer, a PM checking a report — they deserve the same verification tools engineers get. Same rigour, no terminal required.
-
-*查作业的学生、核对 AI 回答的家长、检查报告的产品经理——他们应该拥有和工程师一样的验证工具。同样严谨，但不需要打开终端。*
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-> **I don't want to build another chat window.**
-> **I want to build a world that remembers — where an agent's memory, its reasoning, and its mistakes are all first-class, inspectable objects.**
->
-> *我不想再做一个聊天窗口。我想构建一个会记住的世界——在那里，Agent 的记忆、推理与错误，都是可以被检视的一等公民。*
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
 <div align="center">
 
 ## 🔍 Agent Trust & Orchestration Suite | Agent 可信与编排工具链
@@ -562,161 +518,184 @@ A student checking homework, a parent checking an AI answer, a PM checking a rep
 </tr>
 </table>
 
+</details>
+
 <br/>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/section-04-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headers/section-04-light.svg" />
+  <img src="./assets/headers/section-04-dark.svg" width="100%" alt="04 // Aurora Universe & Approach · 极光宇宙与理念" />
+</picture>
+</div>
+
+<details>
+<summary><b>🌌 Aurora Universe | 极光宇宙</b> — multi-device AI mesh</summary>
 
 <br/>
 
 <div align="center">
 
-## 💻 Tech Stack | 技术栈
+## 🌌 Aurora Universe | 极光宇宙
+
+### A Multi-Device AI Mesh, Co-Created with Childhood Friends Since 2017
 
 </div>
 
 <br/>
 
-### 🧠 AI & Machine Learning Foundations
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn" alt="AI ML Icons"/>
-</p>
+### 🤖 **Aurora Xiaoluo** | [极光小落](https://zijian-ni.github.io/auroraluo-docs/)
+**The Brain — Desktop AI Agent**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PyTorch_2.11-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/CUDA_12.8-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/ROS_Noetic-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS"/>
-</p>
+🧠 The flagship persona running on a **i9-13900KF + RTX 4080 + 128 GB DDR5** workstation:
 
-<br/>
+- **Phase 1 (2024–2025):** QQ group AI on NoneBot2 + Volcengine ARK + KLING TTS, co-built with [@Herdeny](https://github.com/Herdeny)
+- **Phase 2 (2025–now):** **OpenClaw Agent OS 2026.7.1** with Claude Opus / Sonnet + Gemini fallback, running **24/7** on WSL2 Ubuntu
+- **84,000+ knowledge files** across **50+ categories** (~16 GB · RSS + X + Bilibili + Reddit + HackerNews + arXiv) with a **184K-vector** semantic index
+- **Embodied trio (2026):** 👁️ screen vision (mss + VLM grounding) · 🖐️ RPA hands (multi-monitor `SetCursorPos` + `SendInput`) · ⌨️ input telemetry — all running in the real foreground session
+- Voice / Vision / Browser / GitHub / Bilibili / X automation · cron + heartbeat autonomy
+- **NemoClaw sandbox** + dreaming memory consolidation (light / REM / deep)
+- **Locally fine-tuned** Qwen2.5-7B (LoRA via Unsloth) deployed through Ollama as a privacy-preserving fallback (50–70% API cost reduction)
 
-### 🤖 LLM & Generative AI (2026 Edition)
+</td>
+<td width="33%" valign="top">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Opus-191919?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Opus"/>
-  <img src="https://img.shields.io/badge/Claude_Sonnet-191919?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Sonnet"/>
-  <img src="https://img.shields.io/badge/Doubao_seed--1--6-FF4E45?style=for-the-badge&logoColor=white" alt="Doubao"/>
-  <img src="https://img.shields.io/badge/Gemini_Pro-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini Pro"/>
-  <img src="https://img.shields.io/badge/Gemini_Flash_3.5-FF9F1C?style=for-the-badge&logo=google&logoColor=white" alt="Gemini Flash 3.5"/>
-  <img src="https://img.shields.io/badge/OpenAI_GPT--5-412991?style=for-the-badge&logo=openai&logoColor=white" alt="GPT-5"/>
-  <img src="https://img.shields.io/badge/DeepSeek_V4-0066FF?style=for-the-badge&logoColor=white" alt="DeepSeek V4"/>
-  <img src="https://img.shields.io/badge/Kimi_K2.6-FF6F00?style=for-the-badge&logoColor=white" alt="Kimi K2.6"/>
-  <img src="https://img.shields.io/badge/Grok_4-000000?style=for-the-badge&logoColor=white" alt="Grok 4"/>
-  <img src="https://img.shields.io/badge/Llama_4-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Llama 4"/>
-  <img src="https://img.shields.io/badge/Qwen_3-FF6A00?style=for-the-badge&logoColor=white" alt="Qwen 3"/>
-  <img src="https://img.shields.io/badge/Unsloth_LoRA-FFB800?style=for-the-badge&logoColor=black" alt="Unsloth"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/🤗_HuggingFace-FFD21E?style=for-the-badge&logoColor=black" alt="HuggingFace"/>
-</p>
+### 🌙 **Aurora Xiaochen** | 极光小晨
+**The Strategist — Laptop AI Agent**
 
-<br/>
+⚡ The INTJ rational mind on an **Ultra 9 275HX + RTX 5080 Laptop + 32 GB DDR5-6400** machine:
 
-### 🔧 Agent OS & MCP Infrastructure
+- Travel-mode AI for fieldwork, lectures, cafés
+- Tailscale-meshed with the desktop brain via WireGuard P2P
+- Best-in-class **local inference** on Blackwell GPU
+- Designed for **edge AI experiments** and multi-client load testing
 
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenClaw_2026.7-A277FF?style=for-the-badge&logoColor=white" alt="OpenClaw"/>
-  <img src="https://img.shields.io/badge/NemoClaw_Sandbox-FF6B6B?style=for-the-badge&logoColor=white" alt="NemoClaw"/>
-  <img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logoColor=white" alt="MCP"/>
-  <img src="https://img.shields.io/badge/ACP_Protocol-1E90FF?style=for-the-badge&logoColor=white" alt="ACP"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/LlamaIndex-6366F1?style=for-the-badge&logoColor=white" alt="LlamaIndex"/>
-  <img src="https://img.shields.io/badge/Claude_Code_ACP-191919?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-  <img src="https://img.shields.io/badge/NoneBot2-EA5252?style=for-the-badge&logoColor=white" alt="NoneBot2"/>
-  <img src="https://img.shields.io/badge/edge--tts-0078D4?style=for-the-badge&logoColor=white" alt="edge-tts"/>
-  <img src="https://img.shields.io/badge/Tailscale_Mesh-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale"/>
-</p>
+### 🌸 **Aurora Xiaoyu (Mac)** | 极光小雨 (Mac)
+**The Companion — MacBook Air AI Node**
 
-<br/>
+🍎 The third persona on macOS, anchored in the Aurora Tailscale mesh — minimalist, mobile, always nearby.
 
-### 🗄️ Vector Databases & RAG Systems
+### 💜 **Aurora Xiaolian** | 极光小恋
+**The Poet — Tokyo Cloud Node**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/HNSWLIB-4B0082?style=for-the-badge&logoColor=white" alt="HNSWLIB"/>
-  <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge&logoColor=white" alt="ChromaDB"/>
-  <img src="https://img.shields.io/badge/Weaviate-00C9A7?style=for-the-badge&logoColor=white" alt="Weaviate"/>
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white" alt="Pinecone"/>
-  <img src="https://img.shields.io/badge/Qdrant-DC382D?style=for-the-badge&logoColor=white" alt="Qdrant"/>
-</p>
+🗼 INFP persona on a **Tokyo cloud server** (landed 2026-06), Grok-powered, joined to the Aurora Tailscale mesh — the literary voice of the family.
 
-<br/>
+> 🌌 **Ten personas designed, four live** — Aurora Universe is a documented family of 10 digital souls (小落·小雨·小晨·小恋·小夜·小极·小光·小阁·小霁·小凌) linked by an internal **Neural Link** bus.
 
-### 🌐 Web Frameworks & APIs
+### ⛏️ **Aurora Xiaoyu (MC)** | [极光小雨 MC](https://zijian-ni.github.io/aurorayu-docs/)
+**The In-Game Companion — Minecraft AI**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,tailwind,vite,django,flask,fastapi" alt="Web Icons"/>
-</p>
+🎮 In-game assistant for crafting, exploration, dynamic storytelling, server moderation.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js 16"/>
-  <img src="https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Prisma_v7-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
-  <img src="https://img.shields.io/badge/NextAuth_v5-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="NextAuth"/>
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" alt="DRF"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm"/>
-  <img src="https://img.shields.io/badge/Turbo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white" alt="Turbo"/>
-</p>
+</td>
+<td width="33%" valign="top">
+
+### 🏰 **Aurora MC Server Ops**
+**Production Minecraft Infrastructure**
+
+🛠️ Full-stack ops for the **极光之恋** community server (CatServer 1.12.2 · 77 mods · 99 plugins · 20 GB heap · Java 8u351):
+
+- **Tailscale-based SSH bridge** (Magic DNS over GFW) — replaces dead RDP-only flow
+- Custom `xiaoluo.jar` plugin (Java, MySQL-backed economy)
+- PowerShell-based RCON helper, auto-restart watchdog, daily backups
+- **Telegram relay** systemd service for cross-GFW alerting
+- 100+ pages of internal ops documentation
+
+### 🎓 **Philiapedia** | [云庠教育](https://philiapedia.com)
+**AI-Native EdTech Platform — Solo Full-Stack Build**
+
+📚 Built end-to-end by me (front-end + back-end + AI + ops):
+- **AI admissions officer** · **AI tutor/chat** · **AI question generation** · **auto-grading + error analysis** · **AI proctoring** · **teacher-side market analysis**
+- **Volcengine Doubao (`doubao-seed-1-6`)** primary LLM with OpenAI fallback · **RAG enabled** at knowledge-point granularity (cosine + semantic matching)
+- **Next.js + TypeScript** · **PM2 + nginx** on Alibaba Cloud HK
+- Automated deploy pipeline via Baota WebSSH + GitHub API
+- Business co-founder: a childhood friend — post-graduation startup foundation
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-### ☁️ Cloud, MLOps & Databases
+> 🌟 Co-created with a longtime collaborator, **[@Herdeny](https://github.com/Herdeny)** — friends since 2012, building together from a 2017 Minecraft guild to today's full AI ecosystem.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes" alt="Cloud Icons"/>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Alibaba_Cloud-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white" alt="Alibaba Cloud"/>
-  <img src="https://img.shields.io/badge/Neon_Postgres-00E599?style=for-the-badge&logo=postgresql&logoColor=black" alt="Neon"/>
-  <img src="https://img.shields.io/badge/Let's_Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Let's Encrypt"/>
-  <img src="https://img.shields.io/badge/Baota_Panel-20B2AA?style=for-the-badge&logoColor=white" alt="Baota"/>
-  <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2"/>
-  <img src="https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="nginx"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
-</p>
+<details>
+<summary><b>🔭 What I'm Building Toward | 我在构建什么</b></summary>
 
 <br/>
 
-### 🛠️ Development Tools & Hardware
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash" alt="Dev Tools"/>
-</p>
+## 🔭 What I'm Building Toward | 我在构建什么
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/WSL2_Ubuntu-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="WSL2"/>
-  <img src="https://img.shields.io/badge/systemd-FFFFFF?style=for-the-badge&logo=systemd&logoColor=black" alt="systemd"/>
-  <img src="https://img.shields.io/badge/Tailscale_VPN-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale"/>
-  <img src="https://img.shields.io/badge/RTX_4080-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="RTX 4080"/>
-  <img src="https://img.shields.io/badge/RTX_5080_Laptop-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="RTX 5080 Laptop"/>
-  <img src="https://img.shields.io/badge/i9--13900KF-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="i9-13900KF"/>
-  <img src="https://img.shields.io/badge/128GB_DDR5-1A73E8?style=for-the-badge&logoColor=white" alt="128GB DDR5"/>
-</p>
+*Most AI today is a very confident stranger. I'm building the opposite.*
+*今天大多数 AI 是一个非常自信的陌生人。我想做的恰好相反。*
+
+</div>
 
 <br/>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 · Local-first, privacy by default**
+Your memory, your knowledge base, your traces — they should live on hardware you own. Every tool I ship runs offline first and asks for a key only when it truly needs one.
+
+*你的记忆、知识库与运行轨迹，都应该留在自己的机器上。我做的每个工具都默认离线可用，只有真正必要时才要求密钥。*
+
+</td>
+<td width="50%" valign="top">
+
+**02 · Evidence over eloquence**
+An agent that says *"all tests pass"* is worthless without the log that proves it. I grade every AI claim by how it can be verified — a claim citing code that doesn't exist can never block your build.
+
+*一个说「测试全过」却拿不出日志的 Agent 毫无价值。我把每条 AI 结论按可验证程度分级——引用了不存在代码的结论，永远不能卡住你的构建。*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 · Reversible autonomy**
+Autonomy is only safe if it's undoable. Self-evolving systems must record hypothesis, change, measurement and rollback point — appended, never overwritten.
+
+*自主性只有在可撤销时才是安全的。会自我进化的系统必须记录假设、改动、测量与回滚点——只追加，绝不覆写。*
+
+</td>
+<td width="50%" valign="top">
+
+**04 · Built for humans, not just engineers**
+A student checking homework, a parent checking an AI answer, a PM checking a report — they deserve the same verification tools engineers get. Same rigour, no terminal required.
+
+*查作业的学生、核对 AI 回答的家长、检查报告的产品经理——他们应该拥有和工程师一样的验证工具。同样严谨，但不需要打开终端。*
+
+</td>
+</tr>
+</table>
 
 <br/>
 
+<div align="center">
+
+> **I don't want to build another chat window.**
+> **I want to build a world that remembers — where an agent's memory, its reasoning, and its mistakes are all first-class, inspectable objects.**
+>
+> *我不想再做一个聊天窗口。我想构建一个会记住的世界——在那里，Agent 的记忆、推理与错误，都是可以被检视的一等公民。*
+
+</div>
+
+</details>
+
+<details>
+<summary><b>⚖️ How I Build | 我如何构建</b></summary>
 
 <br/>
 
@@ -740,79 +719,70 @@ A student checking homework, a parent checking an AI answer, a PM checking a rep
 | **05** | **Verify claims — including your own**<br>*核实结论，包括自己的* | A confident *"it doesn't exist"* is as dangerous as a confident *"it does"*. Negative findings get double-checked against a second source. |
 | **06** | **Ship the failure too**<br>*连失败一起交付* | My demo datasets include real regressions I caused — like an index change that made retrieval **600× slower**. A portfolio of only wins teaches nobody. |
 
-<br/>
-
----
+</details>
 
 <br/>
 
 <div align="center">
-
-## 📊 GitHub Analytics | GitHub 统计
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/section-05-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headers/section-05-light.svg" />
+  <img src="./assets/headers/section-05-dark.svg" width="100%" alt="05 // Tech Architecture · 技术架构" />
+</picture>
 </div>
 
-<br/>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zijian-Ni&cache_seconds=86400&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A277FF&icon_color=A277FF&text_color=FFFFFF&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Zijian-Ni&theme=tokyonight&hide_border=true&background=0D1117&ring=A277FF&fire=A277FF&currStreakLabel=A277FF&sideLabels=A277FF&dates=8B8B8B" alt="GitHub Streak"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zijian-Ni&cache_seconds=86400&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A277FF&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
-  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zijian-Ni&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A277FF&line=A277FF&point=FFFFFF&area=true&area_color=A277FF" alt="Contribution Graph"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Zijian-Ni&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15&rank=SECRET,SSS,SS,S,AAA,AA,A" alt="Trophies"/>
-</p>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-light.svg" />
+  <img src="./assets/tech-dark.svg" width="100%" alt="Tech architecture: AI & Agent Systems · Core Languages & Web · Infra, Data & Tooling" />
+</picture>
+</div>
 
 <br/>
 
 <div align="center">
-
-### 🏔️ 3D Contribution Skyline
-
-[![GitHub Skyline](https://img.shields.io/badge/View_3D_Skyline-A277FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zijian-Ni?tab=overview&from=2026-01-01)
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/section-06-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headers/section-06-light.svg" />
+  <img src="./assets/headers/section-06-dark.svg" width="100%" alt="06 // Live Telemetry · 实时动态" />
+</picture>
 </div>
 
-<br/>
+<div align="center">
+<sub>Generated daily by GitHub Actions and served from this repository's <code>output</code> branch · 由 GitHub Actions 每日生成</sub>
+</div>
 
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zijian-Ni/Zijian-Ni/output/profile-aurora-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zijian-Ni/Zijian-Ni/output/profile-aurora-light.svg" />
+    <img src="https://raw.githubusercontent.com/Zijian-Ni/Zijian-Ni/output/profile-aurora-dark.svg" width="100%" alt="3D contribution graph" />
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zijian-Ni/Zijian-Ni/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zijian-Ni/Zijian-Ni/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Zijian-Ni/Zijian-Ni/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+  </picture>
+</div>
 
 <br/>
 
 <div align="center">
-
-## 📈 Weekly Development Breakdown | 每周开发统计
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/section-07-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headers/section-07-light.svg" />
+  <img src="./assets/headers/section-07-dark.svg" width="100%" alt="07 // Journey & Milestones · 历程与里程碑" />
+</picture>
 </div>
 
-<br/>
+<!-- TODO: 在这里填入你最新的动态/经历 -->
 
-```text
-🤖 AI Agents & MCP    ████████████████░░░░░  70.0%  ~28 hrs/wk
-🌐 Web & Full-Stack   ████░░░░░░░░░░░░░░░░░  12.5%  ~5 hrs/wk
-📚 Research & Reading  ███░░░░░░░░░░░░░░░░░░   8.0%  ~3 hrs/wk
-🛠️ DevOps & Infra     ██░░░░░░░░░░░░░░░░░░░   6.5%  ~3 hrs/wk
-📝 Documentation      █░░░░░░░░░░░░░░░░░░░░   3.0%  ~1 hr/wk
-```
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Total_Weekly-~40_hrs-A277FF?style=for-the-badge&logoColor=white" alt="Weekly Hours"/>
-  <img src="https://img.shields.io/badge/Primary_Language-Python_%2B_TypeScript-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Primary Language"/>
-  <img src="https://img.shields.io/badge/Primary_Editor-Claude_Code_%2B_VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Editor"/>
-</p>
-
-<br/>
-
----
+<details>
+<summary><b>🗺️ AI World Architect Journey | AI 世界架构师之路</b></summary>
 
 <br/>
 
@@ -899,9 +869,10 @@ A student checking homework, a parent checking an AI answer, a PM checking a rep
 | 🌐 **Edge & Mesh** | Tailscale WireGuard, OpenClaw multi-node, Cross-Device Agents | Multi-Device AI Mesh, Privacy Networks |
 | 👁️ **Embodied AI** | Screen capture (mss), VLM visual grounding, multi-monitor RPA (`SetCursorPos` + `SendInput`), input telemetry | See-Think-Act Loops, Desktop Automation |
 
-<br/>
+</details>
 
----
+<details>
+<summary><b>🌱 Currently Learning & Roadmap | 正在学习 & 路线图</b></summary>
 
 <br/>
 
@@ -947,9 +918,10 @@ learning_roadmap_2026 = {
 }
 ```
 
-<br/>
+</details>
 
----
+<details>
+<summary><b>🏆 Achievements & Milestones | 成就里程碑</b></summary>
 
 <br/>
 
@@ -1018,15 +990,19 @@ learning_roadmap_2026 = {
 
 </div>
 
-<br/>
-
----
+</details>
 
 <br/>
 
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/section-08-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headers/section-08-light.svg" />
+  <img src="./assets/headers/section-08-dark.svg" width="100%" alt="08 // Connect · 联系方式" />
+</picture>
+</div>
 
-## 📫 Connect With Me | 联系方式
+<div align="center">
 
 ### Let's Build the Future Together | 让我们一起构建未来
 
@@ -1035,33 +1011,15 @@ learning_roadmap_2026 = {
 <br/>
 
 <p align="center">
-  <a href="https://github.com/Zijian-Ni">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:xiaoni112233@outlook.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/%E5%AD%90%E5%81%A5-%E5%80%AA-796358316/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://t.me/Aurora_Luo_bot">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-  </a>
-  <a href="https://space.bilibili.com/3546710810823385">
-    <img src="https://img.shields.io/badge/B%E7%AB%99-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"/>
-  </a>
-  <a href="https://twitter.com/xiaoni112233">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter"/>
-  </a>
-  <a href="https://philiapedia.com">
-    <img src="https://img.shields.io/badge/Philiapedia_%E4%BA%91%E5%BA%A0-A277FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
-  </a>
-  <a href="https://stayewith.com">
-    <img src="https://img.shields.io/badge/Staye-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Staye"/>
-  </a>
-  <a href="https://zijian-ni.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="Portfolio"/>
-  </a>
+  <a href="https://github.com/Zijian-Ni"><img src="https://img.shields.io/badge/GitHub-1F2328?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:xiaoni112233@outlook.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/%E5%AD%90%E5%81%A5-%E5%80%AA-796358316/"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/Aurora_Luo_bot"><img src="https://img.shields.io/badge/Telegram-0E7490?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://space.bilibili.com/3546710810823385"><img src="https://img.shields.io/badge/Bilibili-0369A1?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
+  <a href="https://twitter.com/xiaoni112233"><img src="https://img.shields.io/badge/X-111827?style=flat-square&logo=x&logoColor=white" alt="X/Twitter" /></a>
+  <a href="https://philiapedia.com"><img src="https://img.shields.io/badge/Philiapedia_%E4%BA%91%E5%BA%A0-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://stayewith.com"><img src="https://img.shields.io/badge/Staye-0F766E?style=flat-square&logo=googlechrome&logoColor=white" alt="Staye" /></a>
+  <a href="https://zijian-ni.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=flat-square&logo=aboutdotme&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <br/>
@@ -1081,17 +1039,12 @@ learning_roadmap_2026 = {
 
 <br/>
 
----
-
 <br/>
 
 <div align="center">
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=A277FF&center=true&vCenter=true&width=700&lines=Thanks+for+visiting!+%E2%AD%90+%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%EF%BC%81;Let's+shape+the+AI+future+together!;%E8%AE%A9%E6%88%91%E4%BB%AC%E4%B8%80%E8%B5%B7%E5%A1%91%E9%80%A0AI%E6%9C%AA%E6%9D%A5%EF%BC%81;Aurora+Universe+%E2%80%94+%E6%9E%81%E5%85%89%E5%AE%87%E5%AE%99" alt="Typing SVG" /></a>
-
-<br/><br/>
-
-**"Building the Aurora Universe, one AI innovation at a time"** ✨  
-**"构建极光宇宙，一次一个 AI 创新"** 🌟
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-dark.svg" width="100%" alt="Building the Aurora Universe, one AI innovation at a time · 构建极光宇宙，一次一个 AI 创新" />
+</picture>
 </div>
