@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-27",
+  "_updated": "2026-12-29",
   "agent-replay": {
     "forks": 0,
     "language": "TypeScript",
@@ -21,8 +21,8 @@
     "stars": 0
   },
   "tianji": {
-    "forks": 3,
+    "forks": 4,
     "language": "Python",
-    "stars": 19
+    "stars": 20
   }
 }
