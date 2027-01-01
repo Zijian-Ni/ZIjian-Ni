@@ -56,10 +56,10 @@ LANG_COLORS = {
 # existing profile README. "stats": "github" shows live star + fork counts;
 # "live" is used for Staye, whose source repository is private.
 PROJECTS = [
-    dict(slug="awesome-ai-agents-2026", repo="Zijian-Ni/awesome-ai-agents-2026", index="01",
-         tag="CURATED INDEX", tone=1, title="Awesome AI Agents 2026",
-         lines=["1,850+ resources across 38 categories (en/zh/ja)", "with Agent Almanac & CI freshness gates."],
-         lang="Python", pills=["1850+ Entries", "Trilingual"], stats="github", link="github.com/Zijian-Ni/awesome-ai-agents-2026"),
+    dict(slug="awesome-ai-agents", repo="Zijian-Ni/awesome-ai-agents", index="01",
+         tag="CURATED INDEX", tone=1, title="Awesome AI Agents",
+         lines=["1,960+ resources across 38 categories (en/zh/ja)", "with Agent Almanac & CI freshness gates."],
+         lang="Python", pills=["1960+ Entries", "Trilingual"], stats="github", link="github.com/Zijian-Ni/awesome-ai-agents"),
     dict(slug="staye", repo=None, index="02",
          tag="FULL-STACK", tone=0, title="Staye",
          lines=["Cross-border short-stay platform — 3-rail live", "payments, dual-region Neon WAL & 2,200+ tests."],

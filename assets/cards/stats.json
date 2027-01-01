@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-31",
+  "_updated": "2027-01-01",
   "agent-replay": {
     "forks": 0,
     "language": "TypeScript",
@@ -10,7 +10,7 @@
     "language": "TypeScript",
     "stars": 1
   },
-  "awesome-ai-agents-2026": {
+  "awesome-ai-agents": {
     "forks": 144,
     "language": "Python",
     "stars": 265

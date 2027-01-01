@@ -64,7 +64,7 @@
 
 - **2026.12 · Shipped [`earlycall`](https://github.com/Zijian-Ni/earlycall)** ([Live Demo](https://zijian-ni.github.io/earlycall/)) — Zero-dependency Python library & CLI for sequential LLM/agent A/B evals with a guaranteed error rate; replayed 4,816 SWE-bench Verified races with **40% average compute savings** (up to 73% on large gaps).
 - **2026.12 · [`Staye`](https://stayewith.com) Production v2** — Three-rail live payments (**Stripe LIVE + PayPal LIVE + WeChat Global Pay v3**), **Singapore + London Neon PostgreSQL 18 real-time WAL logical replication** with RTT-aware read routing, 7-dimension ID forensics with cryptographic destruction receipts, trilingual **EN / 中文 / 한국어** SSR, and **236 test files (1,882 unit + 308 real-PG + 24 Playwright E2E)** green in CI.
-- **2026.12 · [`Awesome AI Agents 2026`](https://github.com/Zijian-Ni/awesome-ai-agents-2026)** ([Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents-2026/en/)) — Scaled to **1,850+ curated resources across 38 categories** in trilingual lockstep (`en / zh / ja`, **262★ · 143⑂**) with CI structure, freshness, and spam-audit gates.
+- **2027.01 · [`Awesome AI Agents`](https://github.com/Zijian-Ni/awesome-ai-agents)** ([Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents/en/)) — Scaled to **1,960+ curated resources across 38 categories** in trilingual lockstep (`en / zh / ja`, **265★ · 144⑂**) with CI structure, freshness, and spam-audit gates.
 - **2026.12 · Aurora Cloud Ops & Spatial R&D** — Built `aurora-paas` (`systemd`-isolated lightweight SaaS deploy CLI), `aurora-sentinel` (24/7 cross-region health, payment-probe & host-integrity monitor), and **Apple Vision Pro WebXR** hand-tracking & multimodal spatial HUD prototypes.
 - **2026.08–11 · [`Aurora Evidence Suite`](https://github.com/Zijian-Ni/aurora-evidence-suite)** ([Portal](https://zijian-ni.github.io/aurora-evidence-suite/)) & **[`Tianji 天机`](https://github.com/Zijian-Ni/tianji)** (`19★`) — Expanded local-first agent trust tooling (`Agent Inbox`, `Memory Lens`, `Skillporter`, `ClaimTape`, `Traceboard`, `Evolution Ledger`, `trace-kit`) and hardened multi-server production security across live sites.
 
@@ -117,7 +117,7 @@
 
 💼 **Solo Full-Stack EdTech:** **[Philiapedia (云庠教育)](https://philiapedia.com)** — an AI-driven international education & exam-prep platform maintained since Jan 2023 (63 pages, 31 API routes, 38 services, Doubao + OpenAI fallback + knowledge-point RAG), built end-to-end by me with a childhood friend as business co-founder.
 
-📦 **Open Source:** **30 public repositories · 307+ stars · 9 live GitHub Pages demos** — including [`awesome-ai-agents-2026`](https://github.com/Zijian-Ni/awesome-ai-agents-2026) (`262★ · 143⑂ · 1,850+ resources`), [`earlycall`](https://github.com/Zijian-Ni/earlycall), [`tianji`](https://github.com/Zijian-Ni/tianji) (`19★`), and the [`Aurora Evidence Suite`](https://github.com/Zijian-Ni/aurora-evidence-suite).
+📦 **Open Source:** **30 public repositories · 311+ stars · 9 live GitHub Pages demos** — including [`awesome-ai-agents`](https://github.com/Zijian-Ni/awesome-ai-agents) (`265★ · 144⑂ · 1,960+ resources`), [`earlycall`](https://github.com/Zijian-Ni/earlycall), [`tianji`](https://github.com/Zijian-Ni/tianji) (`19★`), and the [`Aurora Evidence Suite`](https://github.com/Zijian-Ni/aurora-evidence-suite).
 
 🎓 **Dissertation (Shipped):** **BattleSheep AI** — an MCTS/UCT agent for hexagonal strategy games achieving **87.5% win-rate** against greedy opponents (supervised dissertation project).
 
@@ -138,7 +138,7 @@
 
 💼 **长期独立全栈：** **[Philiapedia（云庠教育）](https://philiapedia.com)** —— 自 2023 年 1 月维护至今的 AI 留学与升学备考平台（前端 63 页面、后端 31 路由 / 38 服务模块，豆包主模型 + OpenAI 备用 + 课程知识点 RAG），技术全链路一人落地，发小担任业务合伙人。
 
-📦 **开源生态：** **30 个公开仓库 · 307+ Stars · 9 个在线演示站** —— 涵盖 [`awesome-ai-agents-2026`](https://github.com/Zijian-Ni/awesome-ai-agents-2026)（`262★ · 143⑂ · 1,850+ 条目`）、[`earlycall`](https://github.com/Zijian-Ni/earlycall)、[`天机 Tianji`](https://github.com/Zijian-Ni/tianji)（`19★`）与 [`Aurora Evidence Suite`](https://github.com/Zijian-Ni/aurora-evidence-suite)。
+📦 **开源生态：** **30 个公开仓库 · 311+ Stars · 9 个在线演示站** —— 涵盖 [`awesome-ai-agents`](https://github.com/Zijian-Ni/awesome-ai-agents)（`265★ · 144⑂ · 1,960+ 条目`）、[`earlycall`](https://github.com/Zijian-Ni/earlycall)、[`天机 Tianji`](https://github.com/Zijian-Ni/tianji)（`19★`）与 [`Aurora Evidence Suite`](https://github.com/Zijian-Ni/aurora-evidence-suite)。
 
 🎓 **毕业设计（已交付）：** **BattleSheep AI** —— 基于 MCTS/UCT 的六角棋盘策略博弈智能体，对贪心对手胜率达 **87.5%**（本科毕业设计）。
 
@@ -165,11 +165,11 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Zijian-Ni/awesome-ai-agents-2026">
+  <a href="https://github.com/Zijian-Ni/awesome-ai-agents">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-awesome-ai-agents-2026-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-awesome-ai-agents-2026-light.svg" />
-      <img src="./assets/cards/card-awesome-ai-agents-2026-dark.svg" width="48.5%" alt="Awesome AI Agents 2026 — 1,850+ resources across 38 categories in en/zh/ja with Agent Almanac and CI gates" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-awesome-ai-agents-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-awesome-ai-agents-light.svg" />
+      <img src="./assets/cards/card-awesome-ai-agents-dark.svg" width="48.5%" alt="Awesome AI Agents — 1,960+ resources across 38 categories in en/zh/ja with Agent Almanac and CI gates" />
     </picture>
   </a>
   <a href="https://stayewith.com">
@@ -242,17 +242,17 @@
 <tr>
 <td width="50%" valign="top">
 
-### 📚 [Awesome AI Agents 2026](https://github.com/Zijian-Ni/awesome-ai-agents-2026) — [🌐 Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents-2026/en/)
+### 📚 [Awesome AI Agents (2027)](https://github.com/Zijian-Ni/awesome-ai-agents) — [🌐 Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents/en/)
 **Comprehensive Trilingual AI Agent Catalog** ⭐ **262 · 🍴 143** · **1,850+ resources**
 
 🗂️ Community-curated reference hub for the 2026 AI & Agent ecosystem — actively maintained & spam-audited through **Dec 2026**:
 
 - 📦 **1,850+ resources · 38 categories** — foundation models, multimodal AI, protocols, coding/computer-use/browser/voice/enterprise agents, Physical AI & world models
-- 🌐 **Interactive [Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents-2026/en/)** — static web companion in English, 中文, and 日本語
+- 🌐 **Interactive [Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents/en/)** — static web companion in English, 中文, and 日本語
 - 🧪 **CI structure & freshness gates** — URL-anchored trilingual lockstep audits, auto-recomputed counts, spam/blast PR guard, and primary-source verification
 - 🌍 **Trilingual** — English · 中文 · 日本語
 
-![Stars](https://img.shields.io/github/stars/Zijian-Ni/awesome-ai-agents-2026?style=flat-square&color=A277FF) ![Forks](https://img.shields.io/github/forks/Zijian-Ni/awesome-ai-agents-2026?style=flat-square&color=00D9FF)
+![Stars](https://img.shields.io/github/stars/Zijian-Ni/awesome-ai-agents?style=flat-square&color=A277FF) ![Forks](https://img.shields.io/github/forks/Zijian-Ni/awesome-ai-agents?style=flat-square&color=00D9FF)
 
 </td>
 <td width="50%" valign="top">
@@ -835,7 +835,7 @@ A student checking homework, a parent checking an AI answer, a PM checking an ev
 | **2026.12** | **[`Staye`](https://stayewith.com) Production v2 & Dual-Region WAL** | **3-rail live payments** (Stripe / PayPal / WeChat Global v3), **Singapore + London Neon PG 18 real-time WAL replication** (~260 ms sync, 5.5× RTT drop), 7-dim ID forensics + destruction receipts, **EN/中文/한국어 SSR**, **236 test files (2,214+ tests)** green |
 | **2026.12** | **Multi-Server Security Hardening, `aurora-paas` & `aurora-sentinel`** | Built `systemd`-isolated SaaS deploy CLI & 24/7 6-node health/payment/integrity monitor; hardened live sites (`Staye`, `Philiapedia`) with default-deny firewalls, DTO scrubbing & encrypted off-site backups |
 | **2026.12** | **Apple Vision Pro WebXR & Spatial HUD R&D** | Built browser-native 90 fps 25-joint hand-tracking WebXR experience (Three.js + spatial audio) and multimodal voice-controlled spatial vision HUD |
-| **2026.11** | **OpenClaw 2026.11 Upgrade & [`Tianji`](https://github.com/Zijian-Ni/tianji) Offline Release** | Aligned 100+ skills & multi-model routing; shipped minute-accurate JieQi offline calendar engine & GitHub Pages app (`19★ · 3⑂`); expanded `awesome-ai-agents-2026` with CI table-split & spam guards |
+| **2026.11** | **OpenClaw 2026.11 Upgrade & [`Tianji`](https://github.com/Zijian-Ni/tianji) Offline Release** | Aligned 100+ skills & multi-model routing; shipped minute-accurate JieQi offline calendar engine & GitHub Pages app (`19★ · 3⑂`); expanded [`awesome-ai-agents`](https://github.com/Zijian-Ni/awesome-ai-agents) with CI table-split & spam guards |
 | **2026.09** | **Multi-Node Aurora Fleet Federation** | Connected macOS (`小雨`) and Tokyo cloud (`小恋`) as independent OpenClaw Gateways over Tailscale mesh; unified ACP delegation across Hermes & DeepSeek Harness |
 | **2026.08** | **[`Aurora Evidence Suite`](https://github.com/Zijian-Ni/aurora-evidence-suite) Launch** | Shipped 9 local-first agent trust repos (`Agent Inbox`, `Memory Lens`, `Skillporter`, `ClaimTape`, `Traceboard`, `Evolution Ledger`, `Skill Distillery`, `Aurora Orchestra`, `trace-kit`) + 3-layer memory separation (102K+ KB / 241K+ vectors) |
 | **2026.07** | **Graduated — University of Leeds 🎓** | Awarded **BSc (Hons) Computer Science with Artificial Intelligence (Class II Division i / 2:1)** — 3rd-year weighted average 68/100; Intelligent Systems & Robotics 79, Web Services 74, Secure Computing 74 |
@@ -871,7 +871,7 @@ A student checking homework, a parent checking an AI answer, a PM checking an ev
 
 **Aurora Universe Expansion** 🛠️
 - **30 public GitHub repos** · **307+ total stars** · **146 forks** · **9 live GitHub Pages demos**
-- ⭐ **262 stars · 143 forks** on `awesome-ai-agents-2026` · **1,850+ resources / 38 categories** + Agent Almanac
+- ⭐ **265 stars · 144 forks** on `awesome-ai-agents` · **1,960+ resources / 38 categories** + Agent Almanac
 - `earlycall` · `Aurora Evidence Suite` (9 repos) · `Tianji` (19★) · `Staye` (2,214+ tests) · `Aurora QA` · `SemantiCache` · `Agent Replay` — all shipped
 - Personal AI Agent OS (**OpenClaw 2026.11**) running **24/7** on **102,000+ knowledge files / 66 categories (~16 GB · 241K+ vectors)**
 - Self-built cloud ops (`aurora-paas` + `aurora-sentinel` 24/7 monitoring) + embodied RPA + Vision Pro WebXR R&D
@@ -1037,7 +1037,7 @@ engineering_roadmap = {
 ### 🌟 Project Impact
 
 🤖 **30 Public GitHub Repositories** · AI Evals, Agent Trust, MCP Infrastructure, Memory, Security, Caching, Replay, Metaphysics  
-⭐ **307+ Total Stars · 146 Forks** across the Aurora Universe · **262★ / 143⑂** on `awesome-ai-agents-2026` (**1,850+ resources / 38 categories**)  
+⭐ **311+ Total Stars · 148 Forks** across the Aurora Universe · **265★ / 144⑂** on `awesome-ai-agents` (**1,960+ resources / 38 categories**)  
 📊 **Sequential AI Evals** · [`earlycall`](https://github.com/Zijian-Ni/earlycall) — 40% avg compute savings across 4,816 SWE-bench Verified races with guaranteed error rate  
 🏡 **Live Cross-Border SaaS** · [stayewith.com](https://stayewith.com) — Stripe / PayPal / WeChat Global v3 live payments, SG+UK Neon PG 18 WAL replication, **236 test files (2,214+ tests)** green  
 🎓 **Solo Full-Stack EdTech** · [philiapedia.com](https://philiapedia.com) — live since Jan 2023, Doubao + OpenAI fallback + curriculum RAG  
