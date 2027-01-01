@@ -24,7 +24,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-  <img src="./assets/metrics-dark.svg" width="100%" alt="Impact metrics: 30 public repos · 307+ total stars · 146 forks · 9 live demos · 1,850+ curated resources · 40% average eval compute saved" />
+  <img src="./assets/metrics-dark.svg" width="100%" alt="Impact metrics: 30 public repos · 311+ total stars · 148 forks · 9 live demos · 1,960+ curated resources · 40% average eval compute saved" />
 </picture>
 
 </div>
@@ -43,7 +43,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/status-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/status-light.svg" />
-  <img src="./assets/status-dark.svg" width="100%" alt="Latest signals (Dec 2026): earlycall sequential evals, Staye 3-rail live payments and dual-region Neon WAL sync, Awesome AI Agents 2026 at 1850+ resources, Aurora Ops and Vision Pro WebXR R&amp;D, open to AI / Agent / Full-Stack roles." />
+  <img src="./assets/status-dark.svg" width="100%" alt="Latest signals: earlycall sequential evals, Staye 3-rail live payments and dual-region Neon WAL sync, Awesome AI Agents at 1960+ resources, Aurora Ops and Vision Pro WebXR R&amp;D, open to AI / Agent / Full-Stack roles." />
 </picture>
 </div>
 
@@ -53,7 +53,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/shiplog-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/shiplog-light.svg" />
-  <img src="./assets/shiplog-dark.svg" width="100%" alt="Ship log 2026.08 → 2026.12: earlycall, Staye Production v2, Awesome AI Agents 2026, Aurora Cloud Ops &amp; Spatial R&amp;D, Aurora Evidence Suite &amp; Tianji 天机" />
+  <img src="./assets/shiplog-dark.svg" width="100%" alt="Ship log 2026.08 → 2027.01: Awesome AI Agents, earlycall, Staye Production v2, Aurora Cloud Ops &amp; Spatial R&amp;D, Aurora Evidence Suite &amp; Tianji 天机" />
 </picture>
 </div>
 
@@ -243,11 +243,11 @@
 <td width="50%" valign="top">
 
 ### 📚 [Awesome AI Agents (2027)](https://github.com/Zijian-Ni/awesome-ai-agents) — [🌐 Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents/en/)
-**Comprehensive Trilingual AI Agent Catalog** ⭐ **262 · 🍴 143** · **1,850+ resources**
+**Comprehensive Trilingual AI Agent Catalog** ⭐ **265 · 🍴 144** · **1,960+ resources**
 
-🗂️ Community-curated reference hub for the 2026 AI & Agent ecosystem — actively maintained & spam-audited through **Dec 2026**:
+🗂️ Community-curated reference hub for the AI & Agent ecosystem — continuously updated for **2027** & spam-audited:
 
-- 📦 **1,850+ resources · 38 categories** — foundation models, multimodal AI, protocols, coding/computer-use/browser/voice/enterprise agents, Physical AI & world models
+- 📦 **1,960+ resources · 38 categories** — foundation models, multimodal AI, protocols, coding/computer-use/browser/voice/enterprise agents, Physical AI & world models
 - 🌐 **Interactive [Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents/en/)** — static web companion in English, 中文, and 日本語
 - 🧪 **CI structure & freshness gates** — URL-anchored trilingual lockstep audits, auto-recomputed counts, spam/blast PR guard, and primary-source verification
 - 🌍 **Trilingual** — English · 中文 · 日本語
@@ -870,7 +870,7 @@ A student checking homework, a parent checking an AI answer, a PM checking an ev
 - 💼 **Open to AI / Agent / Full-Stack engineering roles** — flexible start date
 
 **Aurora Universe Expansion** 🛠️
-- **30 public GitHub repos** · **307+ total stars** · **146 forks** · **9 live GitHub Pages demos**
+- **30 public GitHub repos** · **311+ total stars** · **148 forks** · **9 live GitHub Pages demos**
 - ⭐ **265 stars · 144 forks** on `awesome-ai-agents` · **1,960+ resources / 38 categories** + Agent Almanac
 - `earlycall` · `Aurora Evidence Suite` (9 repos) · `Tianji` (19★) · `Staye` (2,214+ tests) · `Aurora QA` · `SemantiCache` · `Agent Replay` — all shipped
 - Personal AI Agent OS (**OpenClaw 2026.11**) running **24/7** on **102,000+ knowledge files / 66 categories (~16 GB · 241K+ vectors)**
@@ -958,7 +958,7 @@ engineering_roadmap = {
         "📊 Shipped earlycall — sequential LLM/agent A/B eval library + live explorer (40% avg savings)",
         "🔍 Shipped Aurora Evidence Suite (9 repos: Agent Inbox, Memory Lens, Skillporter, ClaimTape, Traceboard, Evolution Ledger, trace-kit...)",
         "🏡 Staye v2 — Stripe/PayPal/WeChat Global v3 live payments, SG+UK Neon PG18 WAL replication, 7-dim ID forensics, EN/中文/한국어 SSR, 2,214+ tests green",
-        "📚 Awesome AI Agents 2026 scaled to 1,850+ resources / 38 categories (262★ / 143⑂) + trilingual Agent Almanac",
+        "📚 Awesome AI Agents scaled to 1,960+ resources / 38 categories (265★ / 144⑂) + trilingual Agent Almanac",
         "🔮 Tianji offline calendar & metaphysics web app reached 19★ with minute-accurate JieQi switching",
         "🛡️ Built aurora-paas + aurora-sentinel (24/7 6-node health/integrity monitoring) & hardened live servers",
         "🧠 Upgraded Aurora Fleet to OpenClaw 2026.11 with 3-layer memory (102K+ KB files / 241K+ vectors) + ACP federation",
@@ -996,14 +996,14 @@ engineering_roadmap = {
 
 <p align="center">
   <img src="https://img.shields.io/badge/Aurora_Universe-30_Public_Repos-A277FF?style=for-the-badge&logo=rocket&logoColor=white" alt="Aurora Universe"/>
-  <img src="https://img.shields.io/badge/Total_Stars-307%2B-FFD700?style=for-the-badge&logo=star&logoColor=white" alt="Total Stars"/>
+  <img src="https://img.shields.io/badge/Total_Stars-311%2B-FFD700?style=for-the-badge&logo=star&logoColor=white" alt="Total Stars"/>
   <img src="https://img.shields.io/badge/University_of_Leeds-BSc_CS_with_AI_%C2%B7_2%3A1_Hons-FFD700?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="Education"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Knowledge_Base-102%2C000%2B_Files-FF6B6B?style=for-the-badge&logo=database&logoColor=white" alt="Knowledge Base"/>
   <img src="https://img.shields.io/badge/Vector_Index-241K%2B_Vectors_%C2%B7_66_Cats-00A1D6?style=for-the-badge&logoColor=white" alt="Vectors"/>
-  <img src="https://img.shields.io/badge/Awesome_AI_Agents_2026-%E2%AD%90_262_%C2%B7_143_forks-FFD700?style=for-the-badge&logoColor=white" alt="Awesome AI Agents"/>
+  <img src="https://img.shields.io/badge/Awesome_AI_Agents-%E2%AD%90_265_%C2%B7_144_forks-FFD700?style=for-the-badge&logoColor=white" alt="Awesome AI Agents"/>
 </p>
 
 <p align="center">

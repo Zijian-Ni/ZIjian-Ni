@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" role="img" aria-label="Latest signals (Dec 2026): earlycall sequential evals, Staye 3-rail live payments and dual-region Neon WAL sync, Awesome AI Agents 2026 at 1850+ resources, Aurora Ops and Vision Pro WebXR R&amp;D, open to AI / Agent / Full-Stack roles.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" role="img" aria-label="Latest signals: earlycall sequential evals, Staye 3-rail live payments and dual-region Neon WAL sync, Awesome AI Agents at 1960+ resources, Aurora Ops and Vision Pro WebXR R&amp;D, open to AI / Agent / Full-Stack roles.">
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#5EEAD4"/><stop offset="0.5" stop-color="#A277FF"/><stop offset="1" stop-color="#F0ABFC"/><animateTransform attributeName="gradientTransform" type="translate" values="-0.6 0; 0.6 0; -0.6 0" dur="9s" repeatCount="indefinite"/>
@@ -44,7 +44,7 @@
     <text x="1046" y="29" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="13" letter-spacing="2" fill="#98A3CC">LIVE · 2026.12</text>
 
     <g>
-      <text x="36" y="88" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" fill="#A277FF">❯<tspan dx="12" fill="#C9D1F0">status --now --verified</tspan><tspan dx="16" font-size="13.5" fill="#6F7BA6"># 30 public repos · 307+ stars · 9 live demos</tspan></text>
+      <text x="36" y="88" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="17" fill="#A277FF">❯<tspan dx="12" fill="#C9D1F0">status --now --verified</tspan><tspan dx="16" font-size="13.5" fill="#6F7BA6"># 30 public repos · 311+ stars · 9 live demos</tspan></text>
       <text x="36" y="126" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" fill="#5EEAD4">01</text>
       <text x="68" y="126" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" font-weight="600" fill="#F4F6FF">earlycall</text>
       <text x="184" y="126" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" fill="#6F7BA6">│</text>
@@ -56,7 +56,7 @@
       <text x="36" y="194" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" fill="#F0ABFC">03</text>
       <text x="68" y="194" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" font-weight="600" fill="#F4F6FF">Awesome AI</text>
       <text x="184" y="194" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" fill="#6F7BA6">│</text>
-      <text x="204" y="194" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#C9D1F0">1,850+ resources · 38 categories (en/zh/ja) · Agent Almanac live · 262★ / 143⑂ · CI audited</text>
+      <text x="204" y="194" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#C9D1F0">1,960+ resources · 38 categories (en/zh/ja) · Agent Almanac live · 265★ / 144⑂ · CI audited</text>
       <text x="36" y="228" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" fill="#5EEAD4">04</text>
       <text x="68" y="228" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14.5" font-weight="600" fill="#F4F6FF">Aurora Ops</text>
       <text x="184" y="228" font-family="'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Noto Sans Mono CJK SC', monospace" font-size="14" fill="#6F7BA6">│</text>

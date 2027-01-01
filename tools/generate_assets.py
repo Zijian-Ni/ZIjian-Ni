@@ -293,7 +293,7 @@ def status(t):
     rows = [
         ("01", at[0], "earlycall", "Sequential A/B eval library &amp; live demo · ~40% compute savings across 4,816 SWE-bench Verified races"),
         ("02", at[1], "Staye", "3-rail live payments (Stripe / PayPal / WeChat v3) · SG+UK Neon PG18 WAL sync · 2,200+ tests green"),
-        ("03", at[2], "Awesome AI", "1,850+ resources · 38 categories (en/zh/ja) · Agent Almanac live · 262★ / 143⑂ · CI audited"),
+        ("03", at[2], "Awesome AI", "1,960+ resources · 38 categories (en/zh/ja) · Agent Almanac live · 265★ / 144⑂ · CI audited"),
         ("04", at[0], "Aurora Ops", "OpenClaw 2026.11 · 102K+ KB (241K vec) · aurora-paas + 24/7 sentinel · Vision Pro WebXR R&amp;D"),
         ("05", at[1], "Open Roles", "BSc (Hons) CS with AI (Leeds, 2:1) · Open to AI / Agent / Full-Stack engineering roles · Flexible start"),
     ]
@@ -307,7 +307,7 @@ def status(t):
             f'      <text x="204" y="{y}" font-family="{SANS}" font-size="16" fill="{t["sub"]}">{desc}</text>'
         )
     body = "\n".join(lines_svg)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Latest signals (Dec 2026): earlycall sequential evals, Staye 3-rail live payments and dual-region Neon WAL sync, Awesome AI Agents 2026 at 1850+ resources, Aurora Ops and Vision Pro WebXR R&amp;D, open to AI / Agent / Full-Stack roles.">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Latest signals: earlycall sequential evals, Staye 3-rail live payments and dual-region Neon WAL sync, Awesome AI Agents at 1960+ resources, Aurora Ops and Vision Pro WebXR R&amp;D, open to AI / Agent / Full-Stack roles.">
   <defs>
     {accent_gradient(t)}
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
@@ -351,7 +351,7 @@ def status(t):
     <text x="{W-154}" y="29" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{t["meta"]}">LIVE · 2026.12</text>
 
     <g>
-      <text x="36" y="88" font-family="{MONO}" font-size="17" fill="{a[1] if d else '#6D28D9'}">❯<tspan dx="12" fill="{t["sub"]}">status --now --verified</tspan><tspan dx="16" font-size="13.5" fill="{t["faint"]}"># 30 public repos · 307+ stars · 9 live demos</tspan></text>
+      <text x="36" y="88" font-family="{MONO}" font-size="17" fill="{a[1] if d else '#6D28D9'}">❯<tspan dx="12" fill="{t["sub"]}">status --now --verified</tspan><tspan dx="16" font-size="13.5" fill="{t["faint"]}"># 30 public repos · 311+ stars · 9 live demos</tspan></text>
 {body}
       <text x="36" y="298" font-family="{MONO}" font-size="17" fill="{a[0] if d else '#0F766E'}">❯</text>
       <rect class="cursor" x="60" y="283" width="10" height="19" rx="1.5" fill="{a[0] if d else '#0F766E'}" opacity="0.9"/>
@@ -413,7 +413,7 @@ def bento(t):
     <rect x="32" y="176" width="64" height="3" rx="1.5" fill="url(#accent)"/>
     <text x="32" y="218" font-family="{SANS}" font-size="22" font-weight="500" fill="{t["sub"]}">CS with AI @ University of Leeds</text>
     <text x="32" y="250" font-family="{SANS}" font-size="17" fill="{t["meta"]}">BSc (Hons) · Class II Div i (2:1) · Graduated Jul 2026</text>
-    <text x="32" y="276" font-family="{SANS}" font-size="16.5" fill="{t["meta"]}">30 Public Repos · 307+ Stars · 9 Live Demos</text>
+    <text x="32" y="276" font-family="{SANS}" font-size="16.5" fill="{t["meta"]}">30 Public Repos · 311+ Stars · 9 Live Demos</text>
     ''')
     p, _ = pill(t, 32, 292, "AI AGENT ARCHITECT", at[1])
     parts.append(p)

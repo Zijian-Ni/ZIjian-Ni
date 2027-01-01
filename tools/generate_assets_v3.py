@@ -104,10 +104,10 @@ def head(W, H, label):
 # ---------------------------------------------------------------- METRICS STRIP
 METRICS = [
     ("30", "Public Repos", "公开仓库"),
-    ("307+", "Total Stars", "总星标"),
-    ("146", "Forks", "Fork 数"),
+    ("311+", "Total Stars", "总星标"),
+    ("148", "Forks", "Fork 数"),
     ("9", "Live Demos", "在线演示站"),
-    ("1,850+", "Curated Resources", "精选资源 · 38 类"),
+    ("1,960+", "Curated Resources", "精选资源 · 38 类"),
     ("40%", "Avg Eval Compute Saved", "评测算力平均节省"),
 ]
 
@@ -130,7 +130,7 @@ def metrics(t):
         cells.append(f'    <text x="{cx:.1f}" y="106" text-anchor="middle" font-family="{SANS}" font-size="16" font-weight="600" fill="{t["text"]}">{en}</text>')
         cells.append(f'    <text x="{cx:.1f}" y="128" text-anchor="middle" font-family="{SANS}" font-size="13.5" fill="{t["meta"]}" letter-spacing="1">{zh}</text>')
     body = "\n".join(cells)
-    label = "Impact metrics: 30 public repos, 307+ total stars, 146 forks, 9 live demos, 1,850+ curated resources, 40% average eval compute saved"
+    label = "Impact metrics: 30 public repos, 311+ total stars, 148 forks, 9 live demos, 1,960+ curated resources, 40% average eval compute saved"
     return f'''{head(W, H, label)}
   <defs>{defs(t)}
     {clip(W, H)}
@@ -143,9 +143,9 @@ def metrics(t):
 
 # ---------------------------------------------------------------- SHIP LOG
 SHIPLOG = [
+    ("2027.01", "SCALED", 2, "Awesome AI Agents", "1,960+ resources · 38 categories · en / zh / ja lockstep", "265★ · 144⑂ · Agent Almanac"),
     ("2026.12", "SHIPPED", 0, "earlycall", "Sequential LLM/agent A/B evals · guaranteed error rate", "40% avg compute saved · 4,816 races"),
     ("2026.12", "PRODUCTION v2", 1, "Staye", "3-rail live payments · SG + London Neon PG 18 WAL sync", "236 test files · 2,214+ tests green"),
-    ("2026.12", "SCALED", 2, "Awesome AI Agents 2026", "1,850+ resources · 38 categories · en / zh / ja lockstep", "262★ · 143⑂ · Agent Almanac"),
     ("2026.12", "OPS &amp; R&amp;D", 0, "Aurora Cloud Ops &amp; Spatial R&amp;D", "aurora-paas · aurora-sentinel 24/7 · Vision Pro WebXR", "6-server sentinel · 90 fps hand-tracking"),
     ("2026.08–11", "EXPANDED", 1, "Aurora Evidence Suite &amp; Tianji 天机", "Local-first agent trust tooling · multi-server hardening", "Tianji 19★ · Evidence Suite portal"),
 ]
@@ -183,14 +183,14 @@ def shiplog(t):
         if i:
             rows.append(f'    <line x1="{tx}" y1="{y}" x2="{W-36}" y2="{y}" stroke="{t["stroke"]}" stroke-opacity="{0.07 if d else 0.12}"/>')
     body = "\n".join(rows)
-    label = "Ship log: 2026.12 earlycall, Staye Production v2, Awesome AI Agents 2026, Aurora Cloud Ops and Spatial R&amp;D; 2026.08–11 Aurora Evidence Suite and Tianji"
+    label = "Ship log: 2027.01 Awesome AI Agents, 2026.12 earlycall, Staye Production v2, Aurora Cloud Ops and Spatial R&amp;D; 2026.08–11 Aurora Evidence Suite and Tianji"
     return f'''{head(W, H, label)}
   <defs>{defs(t)}
     {clip(W, H)}
   </defs>
 {frame_open(t, W, H)}
     <text x="36" y="42" font-family="{MONO}" font-size="14" letter-spacing="2.4" fill="{t["meta"]}">SHIP LOG · 交付日志</text>
-    <text x="{W-36}" y="42" text-anchor="end" font-family="{MONO}" font-size="13" letter-spacing="1.6" fill="{t["faint"]}">2026.08 → 2026.12 · 5 ENTRIES</text>
+    <text x="{W-36}" y="42" text-anchor="end" font-family="{MONO}" font-size="13" letter-spacing="1.6" fill="{t["faint"]}">2026.08 → 2027.01 · 5 ENTRIES</text>
     <line x1="36" y1="56" x2="{W-36}" y2="56" stroke="{t["stroke"]}" stroke-opacity="{0.08 if d else 0.14}"/>
 {body}
 {frame_close(t, W, H)}'''
@@ -209,7 +209,7 @@ ECO = [
         ("Aurora Evidence Suite", "9 local-first repos"),
     ]),
     ("OPEN SOURCE &amp; CATALOG", "开源与目录", 2, [
-        ("Awesome AI Agents 2026", "1,850+ · 262★ · 143⑂"),
+        ("Awesome AI Agents", "1,960+ · 265★ · 144⑂"),
         ("Tianji 天机", "offline web app · 19★"),
         ("SemantiCache", "semantic LLM cache"),
         ("MCP Gateway · Bilibili MCP", "MCP infrastructure"),
@@ -248,7 +248,7 @@ def ecosystem(t):
             cols.append(f'    <text x="{x+36:.1f}" y="{iy}" font-family="{SANS}" font-size="16.5" font-weight="600" fill="{t["text"]}">{name}</text>')
             cols.append(f'    <text x="{x+36:.1f}" y="{iy+20}" font-family="{SANS}" font-size="13.5" fill="{t["meta"]}">{sub}</text>')
     body = "\n".join(cols)
-    label = "Ecosystem map: live products (Staye, Philiapedia); evals and agent trust (earlycall, Aurora QA, Agent Replay Debugger, Aurora Evidence Suite); open source and catalog (Awesome AI Agents 2026, Tianji, SemantiCache, MCP Gateway, Bilibili MCP); Aurora Universe and ops (OpenClaw 2026.11 fleet, aurora-paas, aurora-sentinel, Vision Pro WebXR, Lord of Mysteries mod)"
+    label = "Ecosystem map: live products (Staye, Philiapedia); evals and agent trust (earlycall, Aurora QA, Agent Replay Debugger, Aurora Evidence Suite); open source and catalog (Awesome AI Agents, Tianji, SemantiCache, MCP Gateway, Bilibili MCP); Aurora Universe and ops (OpenClaw 2026.11 fleet, aurora-paas, aurora-sentinel, Vision Pro WebXR, Lord of Mysteries mod)"
     return f'''{head(W, H, label)}
   <defs>{defs(t)}
     {clip(W, H)}
